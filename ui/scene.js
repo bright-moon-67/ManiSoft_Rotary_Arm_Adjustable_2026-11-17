@@ -334,6 +334,7 @@ class ArmScene {
     const camera = projection(this.camera, width, height, config, reach);
     grid(context, camera, config, reach);
     drawModel(context, camera.project, armMesh(config, state));
+    this.drawOverlay?.(context, camera.project, state);
     compass(context, camera, height);
   }
 }

@@ -1,0 +1,68 @@
+         1328347 function calls (1279739 primitive calls) in 2.469 seconds
+
+   Ordered by: cumulative time
+   List reduced from 234 to 60 due to restriction <60>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+25847/4096    0.292    0.000    2.106    0.001 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:1149(unpack_hook)
+       50    0.000    0.000    2.027    0.041 /opt/conda/lib/python3.12/site-packages/torch/_compile.py:42(inner)
+ 25982/50    0.062    0.000    2.027    0.041 /opt/conda/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1275(_fn)
+       50    0.089    0.002    2.015    0.040 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:156(_integrate)
+        1    0.000    0.000    1.046    1.046 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:208(rollout)
+        1    0.000    0.000    1.034    1.034 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:195(_advance)
+       25    0.000    0.000    1.033    0.041 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:354(checkpoint)
+       25    0.000    0.000    0.993    0.040 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:1132(_run_fn_with_dynamo_disabled)
+       25    0.001    0.000    0.993    0.040 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:1603(recompute_fn)
+     1000    0.112    0.000    0.902    0.001 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:149(_drift)
+      500    0.178    0.000    0.816    0.002 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py:16(loads)
+     1000    0.292    0.000    0.741    0.001 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rotations.py:5(exp_map)
+    25932    0.090    0.000    0.254    0.000 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:1139(pack_hook)
+      500    0.107    0.000    0.231    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rotations.py:21(log_map)
+      500    0.066    0.000    0.179    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py:36(elastic_torques)
+    25932    0.080    0.000    0.131    0.000 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:1077(pack_hook)
+      500    0.083    0.000    0.131    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/actuator.py:13(update)
+     5001    0.067    0.000    0.115    0.000 {method 'square' of 'torch._C.TensorBase' objects}
+       25    0.055    0.002    0.088    0.004 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:839(check_recomputed_tensors_match)
+     3000    0.006    0.000    0.072    0.000 /opt/conda/lib/python3.12/site-packages/torch/nn/functional.py:5374(pad)
+     2500    0.043    0.000    0.067    0.000 {built-in method torch.where}
+     1000    0.013    0.000    0.065    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py:8(difference)
+     3000    0.064    0.000    0.064    0.000 {built-in method torch._C._nn.pad}
+     1000    0.033    0.000    0.059    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py:12(matvec)
+     1500    0.027    0.000    0.053    0.000 {built-in method torch.cross}
+    25932    0.024    0.000    0.053    0.000 /opt/conda/lib/python3.12/site-packages/torch/autograd/grad_mode.py:80(__enter__)
+    51864    0.031    0.000    0.047    0.000 /opt/conda/lib/python3.12/site-packages/torch/autograd/grad_mode.py:184(__init__)
+     3452    0.046    0.000    0.046    0.000 {built-in method torch.cat}
+     2000    0.025    0.000    0.044    0.000 {method 'sin' of 'torch._C.TensorBase' objects}
+     1500    0.023    0.000    0.039    0.000 {method 'clamp_min' of 'torch._C.TensorBase' objects}
+     2501    0.038    0.000    0.038    0.000 {method 'sum' of 'torch._C.TensorBase' objects}
+     2006    0.037    0.000    0.037    0.000 {built-in method torch.stack}
+    25932    0.014    0.000    0.036    0.000 /opt/conda/lib/python3.12/site-packages/torch/autograd/grad_mode.py:84(__exit__)
+     1000    0.017    0.000    0.034    0.000 {method 'pow' of 'torch._C.TensorBase' objects}
+     1500    0.020    0.000    0.034    0.000 {method 'sqrt' of 'torch._C.TensorBase' objects}
+     2004    0.004    0.000    0.032    0.000 /opt/conda/lib/python3.12/site-packages/torch/_tensor.py:40(wrapped)
+     2500    0.031    0.000    0.031    0.000 {built-in method torch.zeros_like}
+     2000    0.002    0.000    0.028    0.000 /opt/conda/lib/python3.12/site-packages/torch/_tensor.py:1114(__rsub__)
+    51864    0.028    0.000    0.028    0.000 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:1054(_default_meta_extractor)
+     2000    0.026    0.000    0.026    0.000 {built-in method torch.rsub}
+     1000    0.026    0.000    0.026    0.000 {built-in method torch.eye}
+    25932    0.022    0.000    0.024    0.000 /opt/conda/lib/python3.12/site-packages/torch/autograd/grad_mode.py:75(__init__)
+      500    0.012    0.000    0.022    0.000 {built-in method torch._C._linalg.linalg_vector_norm}
+    25957    0.016    0.000    0.022    0.000 /opt/conda/lib/python3.12/site-packages/torch/utils/_contextlib.py:167(__new__)
+    22179    0.019    0.000    0.019    0.000 {method 'detach' of 'torch._C.TensorBase' objects}
+    51800    0.018    0.000    0.018    0.000 /opt/conda/lib/python3.12/weakref.py:454(__contains__)
+      500    0.009    0.000    0.017    0.000 {built-in method torch.atan2}
+    51800    0.016    0.000    0.016    0.000 /opt/conda/lib/python3.12/weakref.py:414(__getitem__)
+    25932    0.016    0.000    0.016    0.000 /opt/conda/lib/python3.12/weakref.py:427(__setitem__)
+   155464    0.013    0.000    0.013    0.000 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:618(_internal_assert)
+    25868    0.009    0.000    0.013    0.000 /opt/conda/lib/python3.12/site-packages/torch/utils/checkpoint.py:1693(_get_current_group)
+      501    0.013    0.000    0.013    0.000 {method 'repeat_interleave' of 'torch._C.TensorBase' objects}
+   103928    0.011    0.000    0.011    0.000 {built-in method torch._C._dynamo.eval_frame.set_eval_frame}
+        1    0.001    0.001    0.011    0.011 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:101(_material)
+    77847    0.010    0.000    0.010    0.000 {built-in method torch.is_grad_enabled}
+        6    0.009    0.002    0.010    0.002 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:102(scalar)
+    51914    0.010    0.000    0.010    0.000 {built-in method torch._C._set_grad_enabled}
+    53091    0.010    0.000    0.010    0.000 {method 'append' of 'list' objects}
+   100/75    0.000    0.000    0.008    0.000 {built-in method builtins.next}
+    52516    0.008    0.000    0.008    0.000 {built-in method builtins.len}
+
+

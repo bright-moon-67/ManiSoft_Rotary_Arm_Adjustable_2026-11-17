@@ -1,0 +1,13 @@
+{
+  "horizon": 15,
+  "target_mm": [
+    8.0,
+    -4.0,
+    -430.0
+  ],
+  "rmse_mm": 10.182212304036517,
+  "final_mm": 8.969637107368188,
+  "last10_max_mm": 9.203008395742746,
+  "success_1mm": false,
+  "source": "DiffManiSoft differentiable simulator closed loop"
+}

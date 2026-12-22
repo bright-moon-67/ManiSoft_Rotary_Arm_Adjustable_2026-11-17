@@ -1,0 +1,38 @@
+/opt/conda/lib/python3.12/site-packages/torch/profiler/profiler.py:272: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+USDT:2026-12-22 04:17:54 149791:149791 ActivityProfilerController.cpp:415] profiler_start
+USDT:2026-12-22 04:17:54 149791:149791 ActivityProfilerController.cpp:455] profiler_stop
+{
+  "torch_profiler": {
+    "kernels": [],
+    "top_kernels_total_us": 0,
+    "device_event_total_us": 0,
+    "kernel_rows": 0
+  },
+  "timeline": {
+    "total_events": 181576,
+    "cpu_events": 181576,
+    "cuda_events": 0,
+    "kernels_per_cycle": 0.0,
+    "memcpy_memset_device_events_per_cycle": 0.0,
+    "synchronize_calls_per_cycle": 0.0,
+    "launch_api_calls_per_cycle": 0.0,
+    "annotation_cpu_elapsed_us_per_cycle": {
+      "control_cycle": 297906.82399999996,
+      "physics_substeps": 297837.848,
+      "actuator": 30813.87199999998,
+      "drift": 70724.68700000015,
+      "internal_force_torque": 102806.286,
+      "integration_boundary": 86558.51499999982
+    },
+    "annotation_device_span_us_per_cycle": {},
+    "annotation_calls_per_cycle": {
+      "control_cycle": 1.0,
+      "physics_substeps": 1.0,
+      "actuator": 250.0,
+      "drift": 250.0,
+      "internal_force_torque": 250.0,
+      "integration_boundary": 250.0
+    }
+  }
+}

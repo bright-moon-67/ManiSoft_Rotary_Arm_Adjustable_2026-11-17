@@ -1,0 +1,81 @@
+{
+  "options": {
+    "algorithm": "bptt",
+    "task": "target_switch",
+    "sections": 3,
+    "envs": 1024,
+    "horizon": 20,
+    "updates": 2,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cuda",
+    "dtype": "float64",
+    "seed": 0,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": "results/V0.7/run-20261222T0548/task_training/switch_bptt_seed0/train",
+    "tracking_path": "circle",
+    "speed_m_s": null,
+    "path_length_m": null,
+    "initial_deformation": 0.0,
+    "switch_step": null,
+    "velocity_source": "true",
+    "activation_source": "sim",
+    "train_dataset": null,
+    "val_dataset": null,
+    "val_split": "val",
+    "env_steps": null,
+    "wall_seconds": null,
+    "val_horizon": 0,
+    "eval_every": 0,
+    "best_output": false,
+    "resolved_val_horizon": 20
+  },
+  "ranges": {},
+  "validation_seed": 1000000,
+  "before": {
+    "rmse_mm": 13.542741225094975,
+    "final_mm": 12.817233952920905,
+    "max_mm": 27.87008212133008
+  },
+  "after": {
+    "rmse_mm": 12.873885691229388,
+    "final_mm": 11.485076768174611,
+    "max_mm": 27.95166995331129
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -9.28089076016733,
+      "gradient_norm": 9.223788576741972,
+      "env_steps": 20480,
+      "wall_s": 53.65363947600417
+    },
+    {
+      "update": 2,
+      "reward": -8.777352662754067,
+      "gradient_norm": 8.519889882867135,
+      "env_steps": 40960,
+      "wall_s": 106.72876465499576
+    }
+  ],
+  "validation_curve": [],
+  "best_validation": null,
+  "training_cost": {
+    "optimizer_updates": 2,
+    "outer_updates": 2,
+    "env_steps": 40960,
+    "gradient_horizon": 20,
+    "gradient_mode": "checkpoint_recompute",
+    "wall_s": 116.1831852280011,
+    "env_steps_per_s": 352.54671250077166,
+    "peak_gpu_mib": 1065.84033203125,
+    "peak_gpu_delta_mib": 1051.72021484375,
+    "gpu_utilization_mean": null,
+    "gpu_utilization_max": null,
+    "device": "cuda"
+  }
+}

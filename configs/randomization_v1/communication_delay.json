@@ -1,0 +1,4 @@
+{
+  "delay_steps": [0, 2],
+  "delay_jitter_steps": [0, 1]
+}

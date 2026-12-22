@@ -1,0 +1,34 @@
+{
+  "options": {
+    "algorithm": "actor_critic",
+    "task": "random_reach",
+    "sections": 3,
+    "envs": 4,
+    "horizon": 3,
+    "updates": 0,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cpu",
+    "dtype": "float64",
+    "seed": 42,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": "results/learning/random_reach/actor_critic/policy.pt",
+    "output": "results/server-M4ILixOh/actor_critic"
+  },
+  "ranges": {},
+  "validation_seed": 1000042,
+  "before": {
+    "rmse_mm": 17.556706432302807,
+    "final_mm": 14.802342064227028,
+    "max_mm": 23.32143388488691
+  },
+  "after": {
+    "rmse_mm": 17.556706432302807,
+    "final_mm": 14.802342064227028,
+    "max_mm": 23.32143388488691
+  },
+  "history": []
+}

@@ -1,0 +1,80 @@
+{
+  "source": "PyElastica",
+  "active": [
+    "youngs_modulus_pa",
+    "chamber_time_constant_s",
+    "damping",
+    "max_length_ratio",
+    "section_bending_scales[0]",
+    "section_bending_scales[1]",
+    "section_bending_scales[2]"
+  ],
+  "nominal": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "truth": {
+    "youngs_modulus_pa": 1760000.0,
+    "chamber_time_constant_s": 0.11599999999999999,
+    "damping": 8.4,
+    "max_length_ratio": 1.46,
+    "section_bending_scales": [
+      1.12,
+      0.02125,
+      0.028999999999999998
+    ]
+  },
+  "fitted": {
+    "youngs_modulus_pa": 1759999.9999895552,
+    "chamber_time_constant_s": 0.11599999999746845,
+    "damping": 8.400000002166506,
+    "max_length_ratio": 1.459999999993355,
+    "section_bending_scales": [
+      1.1199999999951358,
+      0.021249998581269983,
+      0.029000008320743828
+    ]
+  },
+  "relative_error": {
+    "youngs_modulus_pa": 5.934475133528849e-12,
+    "chamber_time_constant_s": 2.1823765017359165e-11,
+    "damping": 2.579174651629046e-10,
+    "max_length_ratio": 1.4445666884910224e-11,
+    "section_bending_scales[0]": 4.343192472333612e-12,
+    "section_bending_scales[1]": 6.676376551606467e-08,
+    "section_bending_scales[2]": 2.8692220088721854e-07
+  },
+  "singular_values": [
+    71.10754071157073,
+    22.372780559994855,
+    4.187106939103303,
+    1.709599925950631,
+    0.24567521912443455,
+    0.008879831829710543,
+    0.0030911099968210214
+  ],
+  "unreliable": [],
+  "training_sse_mm2": [
+    112.55305549709409,
+    6.327331118348797,
+    0.09229116793899479,
+    0.010041711226419968,
+    0.00011743561126416853,
+    4.955968771675402e-07,
+    1.5326056902553666e-08,
+    1.378119854320578e-10,
+    1.6641642257887257e-14,
+    1.5933587728733904e-18
+  ],
+  "validation_before_mm": 3.733416617123546,
+  "validation_after_mm": 7.792553787996351e-10,
+  "converged": true,
+  "status": "`gtol` termination condition is satisfied."
+}

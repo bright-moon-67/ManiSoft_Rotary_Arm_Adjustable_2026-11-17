@@ -1,0 +1,34 @@
+{
+  "options": {
+    "algorithm": "bptt",
+    "task": "moving_target",
+    "sections": 4,
+    "envs": 4,
+    "horizon": 3,
+    "updates": 0,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cpu",
+    "dtype": "float64",
+    "seed": 42,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": "results\\learning\\random_reach\\bptt\\policy.pt",
+    "output": null
+  },
+  "ranges": {},
+  "validation_seed": 1000042,
+  "before": {
+    "rmse_mm": 11.8707874101877,
+    "final_mm": 9.194888292376174,
+    "max_mm": 14.540648509860514
+  },
+  "after": {
+    "rmse_mm": 11.8707874101877,
+    "final_mm": 9.194888292376174,
+    "max_mm": 14.540648509860514
+  },
+  "history": []
+}

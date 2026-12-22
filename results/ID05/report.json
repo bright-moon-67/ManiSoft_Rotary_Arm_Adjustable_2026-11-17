@@ -1,0 +1,57 @@
+{
+  "source": "PyElastica",
+  "active": [
+    "max_length_ratio"
+  ],
+  "nominal": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "truth": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.46,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "fitted": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.4600000000001452,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "relative_error": {
+    "max_length_ratio": 3.155253835984695e-13
+  },
+  "singular_values": [
+    67.04084970683982
+  ],
+  "unreliable": [],
+  "training_sse_mm2": [
+    28.807742512838203,
+    0.5519464148946384,
+    0.0003492542869121923,
+    1.5463021929800173e-10,
+    2.483774440321228e-18
+  ],
+  "validation_before_mm": 1.8725460927132678,
+  "validation_after_mm": 6.763281270658205e-10,
+  "converged": true,
+  "status": "`gtol` termination condition is satisfied."
+}

@@ -1,0 +1,50 @@
+{
+  "options": {
+    "algorithm": "bptt",
+    "task": "random_reach",
+    "sections": 3,
+    "envs": 4,
+    "horizon": 3,
+    "updates": 3,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cpu",
+    "dtype": "float64",
+    "seed": 42,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": null
+  },
+  "ranges": {},
+  "validation_seed": 1000042,
+  "before": {
+    "rmse_mm": 19.01469348779258,
+    "final_mm": 16.696835950855007,
+    "max_mm": 24.509606221871415
+  },
+  "after": {
+    "rmse_mm": 18.27396033967921,
+    "final_mm": 15.726642772065134,
+    "max_mm": 23.920523523766683
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -2.555626865758351,
+      "gradient_norm": 1.6015675466939123
+    },
+    {
+      "update": 2,
+      "reward": -1.9868882565249821,
+      "gradient_norm": 1.2786862823546836
+    },
+    {
+      "update": 3,
+      "reward": -2.1692377191111274,
+      "gradient_norm": 1.578239332234612
+    }
+  ]
+}

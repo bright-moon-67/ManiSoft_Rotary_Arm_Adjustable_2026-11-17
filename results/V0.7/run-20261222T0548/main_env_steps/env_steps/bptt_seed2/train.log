@@ -1,0 +1,10 @@
+/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/.venv-torch/bin/python examples/train_policy.py --algorithm bptt --task reach --sections 3 --envs 1024 --horizon 5 --updates 100000 --chunk 25 --device cuda --dtype float64 --seed 2 --train-dataset results/V0.7/eval_sets/targets.npz --val-dataset results/V0.7/eval_sets/targets.npz --val-split val --best-output --eval-every 4 --velocity-source true --activation-source sim --initial-deformation 0.0 --output results/V0.7/run-20261222T0548/main_env_steps/env_steps/bptt_seed2/train --val-horizon 15 --env-steps 40960
+{'update': 1, 'reward': -2.4174676351290243, 'gradient_norm': 1.8755701920894547, 'env_steps': 5120, 'wall_s': 13.711127902992303}
+{'update': 2, 'reward': -2.3199656979752876, 'gradient_norm': 1.7815564032134474, 'env_steps': 10240, 'wall_s': 26.893770287002553}
+{'update': 3, 'reward': -2.2456598271775317, 'gradient_norm': 1.712051276834232, 'env_steps': 15360, 'wall_s': 40.269395566996536}
+{'update': 4, 'reward': -2.1620032621802303, 'gradient_norm': 1.6088864058616035, 'env_steps': 20480, 'wall_s': 54.03878763099783, 'val': {'rmse_mm': 13.186973961295744, 'final_mm': 12.055324904924346, 'last10_max_mean_mm': 12.625145570044614, 'success_rate_1mm': 0.0}}
+{'update': 5, 'reward': -2.0926868381449633, 'gradient_norm': 1.530890618819428, 'env_steps': 25600, 'wall_s': 73.55948868699488}
+{'update': 6, 'reward': -2.0191274008826485, 'gradient_norm': 1.4181153359475511, 'env_steps': 30720, 'wall_s': 86.84198839298915}
+{'update': 7, 'reward': -1.9533699955977553, 'gradient_norm': 1.3236381320192765, 'env_steps': 35840, 'wall_s': 99.91595727599633}
+{'update': 8, 'reward': -1.9046346760180777, 'gradient_norm': 1.200043060366464, 'env_steps': 40960, 'wall_s': 113.02849104299094, 'val': {'rmse_mm': 13.821946923023614, 'final_mm': 14.096926879291468, 'last10_max_mean_mm': 14.605806211571146, 'success_rate_1mm': 0.0}}
+{'rmse_mm': 12.89899381174607, 'final_mm': 9.632664164288213, 'max_mm': 16.41924662483433} {'rmse_mm': 11.191848377383005, 'final_mm': 9.278282644310174, 'max_mm': 14.609282370767183}

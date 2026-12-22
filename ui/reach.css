@@ -1,0 +1,39 @@
+.workspace {grid-template-columns:minmax(0,1fr) 356px}
+.topbar {min-height:80px}
+.viewport {height:clamp(480px,calc(100dvh - 166px),900px)}
+.panel {padding:16px 18px;background:var(--panel)}
+.panel h2,.transport,.actions,.metrics,#legend {display:flex;align-items:center;gap:10px}
+.panel h2,.metrics {justify-content:space-between}
+small,.metrics,#status,#commands,#legend,a {font-size:12px;color:var(--muted);font-weight:400}
+a {text-decoration:none;margin-right:8px}
+a:hover {color:var(--green)}
+.fields {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0;font-size:12px}
+.fields input,select {background:var(--inset);border:1px solid #39495c;border-radius:8px;color:var(--text);padding:8px}
+.fields input {display:block;width:100%;margin-top:5px;font-size:15px}
+#run,#seek {flex:1;min-width:40px}
+#status {margin-top:10px;line-height:1.6}
+#status[data-pass=true],#distance {color:var(--green)}
+#status[data-pass=false] {color:var(--gold)}
+#coords {position:absolute;right:16px;bottom:15px;font-size:13px;pointer-events:none}
+#xyz {margin:6px 0}
+#legend span::before {content:"";display:inline-block;border-radius:50%;width:8px;height:8px;background:#ff737e;margin-right:5px}
+#legend span:nth-child(2)::before {background:var(--green)}
+#legend span:nth-child(3)::before {background:var(--gold)}
+#legend span:nth-child(4)::before {background:var(--blue)}
+#settings {color:var(--muted)}
+.transport {font-size:13px}
+#seek {accent-color:var(--green)}
+#curve {width:100%;height:80px;margin:10px 0}
+.metrics b {display:block;color:var(--text);font-size:15px;margin-top:4px;font-weight:550}
+.results {margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+#commands {display:grid;grid-template-columns:auto repeat(4,1fr);gap:6px;margin-top:12px;text-align:center;line-height:23px}
+#commands output {background:linear-gradient(to right,var(--tone) var(--level),var(--inset) var(--level));color:var(--text);border-radius:4px}
+main {font-variant-numeric:tabular-nums}
+@media(max-width:900px){
+.workspace {grid-template-columns:1fr}
+.viewport {height:50dvh;min-height:350px}
+.topbar {padding:14px 0}
+.transport {gap:6px;flex-wrap:wrap}
+.view-header p {display:none}
+#legend {gap:5px}
+}

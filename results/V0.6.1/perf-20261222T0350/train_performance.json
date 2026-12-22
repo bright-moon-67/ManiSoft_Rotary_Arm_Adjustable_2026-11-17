@@ -1,0 +1,510 @@
+{
+  "cpu": "x86_64",
+  "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "python": "3.12.13",
+  "torch": "2.12.1+cu130",
+  "cuda": "13.0",
+  "threads": 1,
+  "seed": 0,
+  "batch": 1024,
+  "sections": 3,
+  "dtype": "float64",
+  "task": "reach",
+  "lr": 0.003,
+  "gamma": 0.99,
+  "warmup": 1,
+  "repeat": 2,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "gpu_mib": 24080.875,
+  "rows": [
+    {
+      "horizon": 1,
+      "mode": "direct",
+      "chunk": null,
+      "status": "ok",
+      "reset_s": 0.0006268919969443232,
+      "sampling_s": 0.6291697029955685,
+      "backward_s": 1.0763420489965938,
+      "update_s": 0.003968401004385669,
+      "total_s": 1.710294360498665,
+      "reset_p95_s": 0.0006661160005023703,
+      "sampling_p95_s": 0.6822833119949792,
+      "backward_p95_s": 1.0779914860031568,
+      "update_p95_s": 0.004148350999457762,
+      "total_p95_s": 1.7619655129965395,
+      "grad_norm_median": 0.35575615740845584,
+      "grad_norm_max": 0.3584893068994239,
+      "grad_norm_min": 0.3530230079174878,
+      "samples": {
+        "reset_s": [
+          0.0006661160005023703,
+          0.0005876679933862761
+        ],
+        "sampling_s": [
+          0.6822833119949792,
+          0.5760560939961579
+        ],
+        "backward_s": [
+          1.0746926119900309,
+          1.0779914860031568
+        ],
+        "update_s": [
+          0.004148350999457762,
+          0.003788451009313576
+        ],
+        "total_s": [
+          1.7619655129965395,
+          1.6586232080007903
+        ],
+        "grad_norm": [
+          0.3530230079174878,
+          0.3584893068994239
+        ]
+      },
+      "peak_gpu_mib": 5160.5908203125,
+      "peak_gpu_reserved_mib": 5338.0,
+      "env_steps_per_s": 598.7273440470422,
+      "simulated_s": 0.02,
+      "realtime": 0.011693893438418791,
+      "substeps_per_control": 250,
+      "checkpoint_steps": null
+    },
+    {
+      "horizon": 1,
+      "mode": "checkpoint",
+      "chunk": 10,
+      "status": "ok",
+      "reset_s": 0.000937459000851959,
+      "sampling_s": 0.7750306939997245,
+      "backward_s": 1.8688515545072732,
+      "update_s": 0.0021426494931802154,
+      "total_s": 2.647116788495623,
+      "reset_p95_s": 0.0013051249989075586,
+      "sampling_p95_s": 0.7869651799992425,
+      "backward_p95_s": 1.8730028670106549,
+      "update_p95_s": 0.0022006999934092164,
+      "total_p95_s": 2.6545934489986394,
+      "grad_norm_median": 0.35575615740845584,
+      "grad_norm_max": 0.3584893068994239,
+      "grad_norm_min": 0.3530230079174878,
+      "samples": {
+        "reset_s": [
+          0.0013051249989075586,
+          0.0005697930027963594
+        ],
+        "sampling_s": [
+          0.7630962080002064,
+          0.7869651799992425
+        ],
+        "backward_s": [
+          1.8730028670106549,
+          1.8647002420038916
+        ],
+        "update_s": [
+          0.0020845989929512143,
+          0.0022006999934092164
+        ],
+        "total_s": [
+          2.6396401279926067,
+          2.6545934489986394
+        ],
+        "grad_norm": [
+          0.3530230079174878,
+          0.3584893068994239
+        ]
+      },
+      "peak_gpu_mib": 303.716796875,
+      "peak_gpu_reserved_mib": 318.0,
+      "env_steps_per_s": 386.8359735582151,
+      "simulated_s": 0.02,
+      "realtime": 0.007555390108558888,
+      "substeps_per_control": 250,
+      "checkpoint_steps": 10
+    },
+    {
+      "horizon": 1,
+      "mode": "checkpoint",
+      "chunk": 25,
+      "status": "ok",
+      "reset_s": 0.000573393001104705,
+      "sampling_s": 0.7793726905001677,
+      "backward_s": 1.949844792507065,
+      "update_s": 0.00219355399167398,
+      "total_s": 2.7321640314985416,
+      "reset_p95_s": 0.00058564699429553,
+      "sampling_p95_s": 0.7825500939943595,
+      "backward_p95_s": 2.0011157100088894,
+      "update_p95_s": 0.0022373069950845093,
+      "total_p95_s": 2.780348125001183,
+      "grad_norm_median": 0.35575615740845584,
+      "grad_norm_max": 0.3584893068994239,
+      "grad_norm_min": 0.3530230079174878,
+      "samples": {
+        "reset_s": [
+          0.00058564699429553,
+          0.00056113900791388
+        ],
+        "sampling_s": [
+          0.7761952870059758,
+          0.7825500939943595
+        ],
+        "backward_s": [
+          2.0011157100088894,
+          1.8985738750052406
+        ],
+        "update_s": [
+          0.0022373069950845093,
+          0.0021498009882634506
+        ],
+        "total_s": [
+          2.780348125001183,
+          2.6839799379959004
+        ],
+        "grad_norm": [
+          0.3530230079174878,
+          0.3584893068994239
+        ]
+      },
+      "peak_gpu_mib": 578.66796875,
+      "peak_gpu_reserved_mib": 602.0,
+      "env_steps_per_s": 374.79448092959296,
+      "simulated_s": 0.02,
+      "realtime": 0.007320204705656113,
+      "substeps_per_control": 250,
+      "checkpoint_steps": 25
+    },
+    {
+      "horizon": 5,
+      "mode": "direct",
+      "chunk": null,
+      "status": "oom",
+      "reason": "CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 8.69 MiB is free. Including non-PyTorch memory, this process has 23.50 GiB memory in use. Of the allocated memory 22.39 GiB is allocated by PyTorch, and 715.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/d"
+    },
+    {
+      "horizon": 5,
+      "mode": "checkpoint",
+      "chunk": 10,
+      "status": "ok",
+      "reset_s": 0.00078400201164186,
+      "sampling_s": 3.909981285491085,
+      "backward_s": 9.6744406229991,
+      "update_s": 0.0073061629955191165,
+      "total_s": 13.592679835004674,
+      "reset_p95_s": 0.0008434980118181556,
+      "sampling_p95_s": 4.020048344988027,
+      "backward_p95_s": 9.70945435599424,
+      "update_p95_s": 0.008068719995208085,
+      "total_p95_s": 13.668439001005027,
+      "grad_norm_median": 1.4007207634708168,
+      "grad_norm_max": 1.4406543343444123,
+      "grad_norm_min": 1.3607871925972213,
+      "samples": {
+        "reset_s": [
+          0.0007245060114655644,
+          0.0008434980118181556
+        ],
+        "sampling_s": [
+          4.020048344988027,
+          3.7999142259941436
+        ],
+        "backward_s": [
+          9.63942689000396,
+          9.70945435599424
+        ],
+        "update_s": [
+          0.008068719995208085,
+          0.0065436059958301485
+        ],
+        "total_s": [
+          13.668439001005027,
+          13.516920669004321
+        ],
+        "grad_norm": [
+          1.4406543343444123,
+          1.3607871925972213
+        ]
+      },
+      "peak_gpu_mib": 542.4453125,
+      "peak_gpu_reserved_mib": 568.0,
+      "env_steps_per_s": 376.67333168656506,
+      "simulated_s": 0.1,
+      "realtime": 0.0073569010095032245,
+      "substeps_per_control": 250,
+      "checkpoint_steps": 10
+    },
+    {
+      "horizon": 5,
+      "mode": "checkpoint",
+      "chunk": 25,
+      "status": "ok",
+      "reset_s": 0.0007334295005421154,
+      "sampling_s": 3.882429739991494,
+      "backward_s": 9.76280708250124,
+      "update_s": 0.006836227505118586,
+      "total_s": 13.652979040998616,
+      "reset_p95_s": 0.000852020995807834,
+      "sampling_p95_s": 3.9291953809879487,
+      "backward_p95_s": 9.795747921001748,
+      "update_p95_s": 0.007125949006876908,
+      "total_p95_s": 13.666391892998945,
+      "grad_norm_median": 1.4007207634708168,
+      "grad_norm_max": 1.4406543343444123,
+      "grad_norm_min": 1.3607871925972213,
+      "samples": {
+        "reset_s": [
+          0.0006148380052763969,
+          0.000852020995807834
+        ],
+        "sampling_s": [
+          3.9291953809879487,
+          3.8356640989950392
+        ],
+        "backward_s": [
+          9.729866244000732,
+          9.795747921001748
+        ],
+        "update_s": [
+          0.006546506003360264,
+          0.007125949006876908
+        ],
+        "total_s": [
+          13.666391892998945,
+          13.639566188998288
+        ],
+        "grad_norm": [
+          1.4406543343444123,
+          1.3607871925972213
+        ]
+      },
+      "peak_gpu_mib": 679.021484375,
+      "peak_gpu_reserved_mib": 716.0,
+      "env_steps_per_s": 375.0097311821193,
+      "simulated_s": 0.1,
+      "realtime": 0.007324408812150768,
+      "substeps_per_control": 250,
+      "checkpoint_steps": 25
+    },
+    {
+      "horizon": 10,
+      "mode": "direct",
+      "chunk": null,
+      "status": "oom",
+      "reason": "CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 8.69 MiB is free. Including non-PyTorch memory, this process has 23.50 GiB memory in use. Of the allocated memory 22.39 GiB is allocated by PyTorch, and 715.02 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/d"
+    },
+    {
+      "horizon": 10,
+      "mode": "checkpoint",
+      "chunk": 10,
+      "status": "ok",
+      "reset_s": 0.0013448610043269582,
+      "sampling_s": 7.891915844498726,
+      "backward_s": 19.406900590489386,
+      "update_s": 0.016677354004059453,
+      "total_s": 27.317001114002778,
+      "reset_p95_s": 0.0020009090076200664,
+      "sampling_p95_s": 7.921606460004114,
+      "backward_p95_s": 19.44251194599201,
+      "update_p95_s": 0.017071385009330697,
+      "total_p95_s": 27.381254355001147,
+      "grad_norm_median": 2.217521709734891,
+      "grad_norm_max": 2.240215940306649,
+      "grad_norm_min": 2.194827479163133,
+      "samples": {
+        "reset_s": [
+          0.0020009090076200664,
+          0.00068881300103385
+        ],
+        "sampling_s": [
+          7.8622252289933385,
+          7.921606460004114
+        ],
+        "backward_s": [
+          19.37128923498676,
+          19.44251194599201
+        ],
+        "update_s": [
+          0.017071385009330697,
+          0.016283322998788208
+        ],
+        "total_s": [
+          27.25274787300441,
+          27.381254355001147
+        ],
+        "grad_norm": [
+          2.240215940306649,
+          2.194827479163133
+        ]
+      },
+      "peak_gpu_mib": 840.84619140625,
+      "peak_gpu_reserved_mib": 868.0,
+      "env_steps_per_s": 374.8581316545375,
+      "simulated_s": 0.2,
+      "realtime": 0.0073214478838776855,
+      "substeps_per_control": 250,
+      "checkpoint_steps": 10
+    },
+    {
+      "horizon": 10,
+      "mode": "checkpoint",
+      "chunk": 25,
+      "status": "ok",
+      "reset_s": 0.0012870369901065715,
+      "sampling_s": 7.787434685000335,
+      "backward_s": 19.765627434506314,
+      "update_s": 0.013568215996201616,
+      "total_s": 27.56808671199542,
+      "reset_p95_s": 0.0018731289892457426,
+      "sampling_p95_s": 7.920751110999845,
+      "backward_p95_s": 20.019151475004037,
+      "update_p95_s": 0.013755742998910137,
+      "total_p95_s": 27.688700151993544,
+      "grad_norm_median": 2.217521709734891,
+      "grad_norm_max": 2.240215940306649,
+      "grad_norm_min": 2.194827479163133,
+      "samples": {
+        "reset_s": [
+          0.0018731289892457426,
+          0.0007009449909674004
+        ],
+        "sampling_s": [
+          7.654118259000825,
+          7.920751110999845
+        ],
+        "backward_s": [
+          20.019151475004037,
+          19.51210339400859
+        ],
+        "update_s": [
+          0.013380688993493095,
+          0.013755742998910137
+        ],
+        "total_s": [
+          27.688700151993544,
+          27.447473271997296
+        ],
+        "grad_norm": [
+          2.240215940306649,
+          2.194827479163133
+        ]
+      },
+      "peak_gpu_mib": 806.93017578125,
+      "peak_gpu_reserved_mib": 844.0,
+      "env_steps_per_s": 371.44398546687586,
+      "simulated_s": 0.2,
+      "realtime": 0.007254765341149919,
+      "substeps_per_control": 250,
+      "checkpoint_steps": 25
+    },
+    {
+      "horizon": 25,
+      "mode": "direct",
+      "chunk": null,
+      "status": "oom",
+      "reason": "CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 8.69 MiB is free. Including non-PyTorch memory, this process has 23.50 GiB memory in use. Of the allocated memory 22.39 GiB is allocated by PyTorch, and 714.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/d"
+    },
+    {
+      "horizon": 25,
+      "mode": "checkpoint",
+      "chunk": 10,
+      "status": "ok",
+      "reset_s": 0.0021476135007105768,
+      "sampling_s": 19.910251975503343,
+      "backward_s": 49.31841444349993,
+      "update_s": 0.04119259650178719,
+      "total_s": 69.27219107100245,
+      "reset_p95_s": 0.003575096998247318,
+      "sampling_p95_s": 20.299309723006445,
+      "backward_p95_s": 49.963637331995415,
+      "update_p95_s": 0.041642438009148464,
+      "total_p95_s": 70.30550548400788,
+      "grad_norm_median": 11.676506784290266,
+      "grad_norm_max": 12.316977724493485,
+      "grad_norm_min": 11.036035844087047,
+      "samples": {
+        "reset_s": [
+          0.003575096998247318,
+          0.0007201300031738356
+        ],
+        "sampling_s": [
+          19.52119422800024,
+          20.299309723006445
+        ],
+        "backward_s": [
+          48.67319155500445,
+          49.963637331995415
+        ],
+        "update_s": [
+          0.04074275499442592,
+          0.041642438009148464
+        ],
+        "total_s": [
+          68.23887665799703,
+          70.30550548400788
+        ],
+        "grad_norm": [
+          12.316977724493485,
+          11.036035844087047
+        ]
+      },
+      "peak_gpu_mib": 1736.048828125,
+      "peak_gpu_reserved_mib": 1790.0,
+      "env_steps_per_s": 369.5566663072714,
+      "simulated_s": 0.5,
+      "realtime": 0.0072179036388138945,
+      "substeps_per_control": 250,
+      "checkpoint_steps": 10
+    },
+    {
+      "horizon": 25,
+      "mode": "checkpoint",
+      "chunk": 25,
+      "status": "ok",
+      "reset_s": 0.0007758954961900599,
+      "sampling_s": 20.118005352996988,
+      "backward_s": 49.356419449002715,
+      "update_s": 0.03687070299201878,
+      "total_s": 69.5122297574926,
+      "reset_p95_s": 0.0007946510013425723,
+      "sampling_p95_s": 20.136916559000383,
+      "backward_p95_s": 49.40134857900557,
+      "update_p95_s": 0.039033967987052165,
+      "total_p95_s": 69.53610071199364,
+      "grad_norm_median": 11.676506784290266,
+      "grad_norm_max": 12.316977724493485,
+      "grad_norm_min": 11.036035844087047,
+      "samples": {
+        "reset_s": [
+          0.0007571399910375476,
+          0.0007946510013425723
+        ],
+        "sampling_s": [
+          20.136916559000383,
+          20.099094146993593
+        ],
+        "backward_s": [
+          49.31149031899986,
+          49.40134857900557
+        ],
+        "update_s": [
+          0.039033967987052165,
+          0.03470743799698539
+        ],
+        "total_s": [
+          69.48835880299157,
+          69.53610071199364
+        ],
+        "grad_norm": [
+          12.316977724493485,
+          11.036035844087047
+        ]
+      },
+      "peak_gpu_mib": 1188.03125,
+      "peak_gpu_reserved_mib": 1226.0,
+      "env_steps_per_s": 368.28051825284194,
+      "simulated_s": 0.5,
+      "realtime": 0.0071929788721258195,
+      "substeps_per_control": 250,
+      "checkpoint_steps": 25
+    }
+  ]
+}

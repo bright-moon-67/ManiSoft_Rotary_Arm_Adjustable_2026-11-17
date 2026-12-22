@@ -1,0 +1,1 @@
+OMP_NUM_THREADS=1 MPLBACKEND=Agg .venv-torch/bin/python benchmarks/realtime_control.py --observations results/V0.6.2/observations.npz --policy bptt ppo actor_critic --device cpu cuda --dtype float64 --cycles 10500 --period 0.02 --spin 0.0003 --inference-calls 10000 --inference-warmup 1000 --warmup-cycles 100 --seed 0 --output results/V0.6.2/control-20261222T0519

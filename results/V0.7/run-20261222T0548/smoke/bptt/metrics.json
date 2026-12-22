@@ -1,0 +1,93 @@
+{
+  "options": {
+    "algorithm": "bptt",
+    "task": "reach",
+    "sections": 3,
+    "envs": 64,
+    "horizon": 3,
+    "updates": 1,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cuda",
+    "dtype": "float64",
+    "seed": 0,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": "results/V0.7/run-20261222T0548/smoke/bptt",
+    "tracking_path": "circle",
+    "speed_m_s": null,
+    "path_length_m": null,
+    "initial_deformation": 0.0,
+    "switch_step": null,
+    "velocity_source": "true",
+    "activation_source": "sim",
+    "train_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_split": "val",
+    "env_steps": null,
+    "wall_seconds": null,
+    "val_horizon": 15,
+    "eval_every": 1,
+    "best_output": true,
+    "resolved_val_horizon": 15
+  },
+  "ranges": {},
+  "validation_seed": 1000000,
+  "before": {
+    "rmse_mm": 14.020774279435711,
+    "final_mm": 11.890543872377531,
+    "max_mm": 16.043457462306396
+  },
+  "after": {
+    "rmse_mm": 13.773849072966517,
+    "final_mm": 11.583227839575587,
+    "max_mm": 15.847947967845458
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -1.7059171305600724,
+      "gradient_norm": 1.231613498735718,
+      "env_steps": 192,
+      "wall_s": 8.21618497199961,
+      "val": {
+        "rmse_mm": 13.108505080220542,
+        "final_mm": 11.447252550422053,
+        "last10_max_mean_mm": 12.106789815382559,
+        "success_rate_1mm": 0.0
+      }
+    }
+  ],
+  "validation_curve": [
+    {
+      "update": 1,
+      "rmse_mm": 13.108505080220542,
+      "final_mm": 11.447252550422053,
+      "last10_max_mean_mm": 12.106789815382559,
+      "success_rate_1mm": 0.0
+    }
+  ],
+  "best_validation": {
+    "rmse_mm": 13.108505080220542,
+    "final_mm": 11.447252550422053,
+    "last10_max_mean_mm": 12.106789815382559,
+    "success_rate_1mm": 0.0
+  },
+  "training_cost": {
+    "optimizer_updates": 1,
+    "outer_updates": 1,
+    "env_steps": 192,
+    "gradient_horizon": 3,
+    "gradient_mode": "checkpoint_recompute",
+    "wall_s": 15.28358835799736,
+    "env_steps_per_s": 12.562494847588146,
+    "peak_gpu_mib": 54.55078125,
+    "peak_gpu_delta_mib": 46.2216796875,
+    "gpu_utilization_mean": null,
+    "gpu_utilization_max": null,
+    "device": "cuda"
+  }
+}

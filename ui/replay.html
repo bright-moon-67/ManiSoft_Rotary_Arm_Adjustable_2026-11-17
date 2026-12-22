@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>软体臂动作回放 · DiffManiSoft</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.workspace {grid-template-columns:minmax(0,1fr) 310px}
+.panel {padding:20px;background:var(--panel)}
+#clips {display:grid;gap:8px;margin:16px 0}
+#clips button {text-align:left;height:44px}
+#clips [aria-pressed=true] {background:#173731;color:var(--green);border-color:#398474}
+.transport {display:flex;align-items:center;gap:14px;font-size:13px;font-variant-numeric:tabular-nums}
+#seek {flex:1;min-width:40px;accent-color:var(--green)}
+select {background:var(--panel);border:1px solid var(--line);padding:8px;border-radius:8px}
+#levels {display:grid;grid-template-columns:auto repeat(4,1fr);gap:12px 8px;margin-top:18px;font-size:12px;text-align:center;color:var(--muted)}
+#levels output {line-height:32px;border-radius:4px;color:white;font-variant-numeric:tabular-nums;
+ background:linear-gradient(to top,var(--tone) var(--fill),#101721 var(--fill))}
+#tip {position:absolute;bottom:16px;right:16px;font-size:13px;font-variant-numeric:tabular-nums;pointer-events:none}
+#tip p {margin-top:6px}
+@media(max-width:900px){.workspace {grid-template-columns:1fr}.viewport{height:55dvh;min-height:360px}
+.controls{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}.transport{gap:6px;flex-wrap:wrap}.view-header p{display:none}}
+</style>
+<script defer src="scene.js"></script>
+<script defer src="motions.js"></script>
+<script defer src="replay.js"></script>
+</head>
+<body>
+<main class="shell">
+  <header class="topbar">
+    <div class="identity"><span class="brand-mark"><i></i><i></i><i></i></span>
+      <div><h1>软体臂动作回放</h1><p>DiffManiSoft · PyTorch 仿真 · 固定基座</p></div>
+    </div>
+    <div class="segmented" aria-label="视角">
+      <button data-view="iso" aria-pressed="true">等轴</button><button data-view="front">正视</button>
+      <button data-view="side">侧视</button><button data-view="top">俯视</button>
+    </div>
+  </header>
+  <div class="workspace">
+    <section class="visual-column">
+      <div class="viewport">
+        <canvas id="scene" tabindex="0" aria-label="软体臂三维视图"></canvas>
+        <div class="view-header"><div><h2 id="title">正在载入轨迹</h2><p>拖动旋转 · 滚轮缩放</p></div></div>
+        <div class="coordinates" id="tip"><span class="metric-label">末端位置 · mm</span><p></p></div>
+      </div>
+      <div class="transport">
+        <button class="button primary" id="play">暂停</button>
+        <input id="seek" type="range" min="0" step="1" value="0" aria-label="回放进度">
+        <output id="time"></output>
+        <select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option><option value="2">2×</option></select>
+      </div>
+    </section>
+    <aside class="controls">
+      <section class="panel"><h2>动作选择</h2><div id="clips"></div>
+        <label class="metric-label"><input type="checkbox" id="cycle" checked> 自动切换动作</label>
+      </section>
+      <section class="panel"><h2>各段通道激活量 · %</h2><div id="levels"></div></section>
+    </aside>
+  </div>
+</main>
+</body>
+</html>

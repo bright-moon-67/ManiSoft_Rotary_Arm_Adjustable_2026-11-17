@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可微 MPC · DiffManiSoft</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reach.css">
+<script defer src="scene.js"></script>
+<script defer src="reach.js"></script>
+</head>
+<body>
+<main class="shell">
+<header class="topbar">
+  <div class="identity"><span class="brand-mark"><i></i><i></i><i></i></span>
+    <div><h1>可微 MPC</h1><p>DiffManiSoft · 固定基座 · 滚动预测控制</p></div>
+  </div>
+  <div class="toolbar"><a href="reach.html">恒定驱动控制</a>
+    <div class="segmented" aria-label="视角">
+      <button data-view="iso" aria-pressed="true">等轴</button><button data-view="front">正视</button>
+      <button data-view="side">侧视</button><button data-view="top">俯视</button>
+    </div>
+  </div>
+</header>
+<div class="workspace">
+<section class="visual-column">
+  <div class="viewport">
+    <canvas id="scene" tabindex="0" aria-label="软体臂三维视图，拖动旋转，滚轮缩放"></canvas>
+    <div class="view-header"><div><h2 id="heading">初始姿态</h2><p>拖动旋转 · 滚轮缩放</p></div>
+      <div id="legend"><span>目标</span><span>末端</span><span>已执行</span><span>预测</span></div></div>
+    <div class="coordinates" id="coords"><div class="metric-label">末端位置 · mm</div>
+      <p id="xyz"></p><div id="distance"></div></div>
+  </div>
+  <div class="transport">
+    <button class="button" id="play" disabled>播放</button>
+    <input type="range" id="seek" min="0" max="12" step="1" value="0" aria-label="回放进度" disabled>
+    <output id="clock"></output>
+    <select id="speed" aria-label="回放速度"><option value=".05">0.05×</option><option value=".1">0.1×</option><option value=".5">0.5×</option><option value="1">1×</option></select>
+  </div>
+</section>
+<aside class="controls">
+  <form class="panel" id="goal">
+    <h2>目标位置 <small>世界坐标 · mm</small></h2>
+    <div class="fields">
+      <label class="axis-x">X<input required type="number" step="any" min="-10000" max="10000" value="8"></label>
+      <label class="axis-y">Y<input required type="number" step="any" min="-10000" max="10000" value="-4"></label>
+      <label class="axis-z">Z<input required type="number" step="any" min="-10000" max="10000" value="-440"></label>
+    </div>
+    <div class="fields" id="settings">
+      <label>预测步数<input required type="number" id="horizon" min="2" max="8" value="3"></label>
+      <label>每轮迭代<input required type="number" id="iterations" min="1" max="5" value="1"></label>
+      <label>执行步数<input required type="number" id="steps" min="1" max="100" value="12"></label>
+    </div>
+    <div class="actions"><button class="button primary" id="run" disabled>启动 MPC</button>
+    <button class="button secondary" id="stop" type="button" hidden>本轮后停止</button>
+    <button class="button secondary" id="resetGoal" type="button">复位</button></div>
+    <p id="status" role="status">正在载入软体臂…</p>
+  </form>
+  <section class="panel"><h2>闭环误差 <small>末端距离 · mm</small></h2>
+    <canvas id="curve" width="640" height="162" aria-label="各控制步的末端误差"></canvas>
+    <div class="metrics">
+      <div>执行步<b id="iteration">—</b></div><div>梯度范数<b id="gradient">—</b></div><div>计算用时<b id="elapsed">—</b></div>
+    </div>
+    <div class="metrics results">
+      <div>当前误差<b id="final">—</b></div><div>预测末步误差<b id="hold">—</b></div>
+    </div>
+  </section>
+  <section class="panel"><h2>已执行驱动 <small>通道指令 · %</small></h2><div id="commands"></div></section>
+</aside>
+</div>
+</main>
+</body></html>

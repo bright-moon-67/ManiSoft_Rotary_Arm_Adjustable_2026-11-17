@@ -1,0 +1,50 @@
+{
+  "options": {
+    "algorithm": "ppo",
+    "task": "random_reach",
+    "sections": 3,
+    "envs": 4,
+    "horizon": 3,
+    "updates": 3,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cpu",
+    "dtype": "float64",
+    "seed": 42,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": null
+  },
+  "ranges": {},
+  "validation_seed": 1000042,
+  "before": {
+    "rmse_mm": 19.01469348779258,
+    "final_mm": 16.696835950855007,
+    "max_mm": 24.509606221871415
+  },
+  "after": {
+    "rmse_mm": 18.95821373593326,
+    "final_mm": 16.66201146284786,
+    "max_mm": 24.429228809669798
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -2.5255190728944488,
+      "gradient_norm": 5.8018555658046
+    },
+    {
+      "update": 2,
+      "reward": -1.9582497912951695,
+      "gradient_norm": 11.468565793579787
+    },
+    {
+      "update": 3,
+      "reward": -2.2847536773607224,
+      "gradient_norm": 7.507131013834214
+    }
+  ]
+}

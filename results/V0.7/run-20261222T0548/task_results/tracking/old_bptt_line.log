@@ -1,0 +1,29 @@
+{
+  "horizon": 25,
+  "rmse_mm": 15.74395682441522,
+  "p95_error_mm": 25.412763133217148,
+  "max_error_mm": 26.48263639187591,
+  "final_error_mm": {
+    "count": 1,
+    "mean": 26.48263639187591,
+    "median": 26.48263639187591,
+    "p95": 26.48263639187591,
+    "max": 26.48263639187591,
+    "min": 26.48263639187591
+  },
+  "phase_lag_steps": {
+    "count": 1,
+    "mean": 5.0,
+    "median": 5.0,
+    "p95": 5.0,
+    "max": 5.0,
+    "min": 5.0
+  },
+  "phase_lag_ms_mean": 100.0,
+  "action_variation_rms": 0.0022845020814892935,
+  "saturation_ratio": 0.0,
+  "task": "tracking",
+  "metric_type": "tracking",
+  "split": "test",
+  "batch": 1
+}

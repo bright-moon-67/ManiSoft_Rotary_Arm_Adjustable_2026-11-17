@@ -1,0 +1,155 @@
+{
+  "options": {
+    "algorithm": "actor_critic",
+    "task": "reach",
+    "sections": 3,
+    "envs": 1024,
+    "horizon": 5,
+    "updates": 100000,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cuda",
+    "dtype": "float64",
+    "seed": 1,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": "results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed1/train",
+    "tracking_path": "circle",
+    "speed_m_s": null,
+    "path_length_m": null,
+    "initial_deformation": 0.0,
+    "switch_step": null,
+    "velocity_source": "true",
+    "activation_source": "sim",
+    "train_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_split": "val",
+    "env_steps": 40960,
+    "wall_seconds": null,
+    "val_horizon": 15,
+    "eval_every": 4,
+    "best_output": true,
+    "resolved_val_horizon": 15
+  },
+  "ranges": {},
+  "validation_seed": 1000001,
+  "before": {
+    "rmse_mm": 12.121866558586818,
+    "final_mm": 9.079326934112679,
+    "max_mm": 15.912777519183473
+  },
+  "after": {
+    "rmse_mm": 10.732761615607505,
+    "final_mm": 11.115246821847647,
+    "max_mm": 12.91564094128229
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -2.1452233295024103,
+      "gradient_norm": 2.6011745586691273,
+      "env_steps": 5120,
+      "wall_s": 13.540595411992399
+    },
+    {
+      "update": 2,
+      "reward": -1.9858320868587755,
+      "gradient_norm": 2.409496177182283,
+      "env_steps": 10240,
+      "wall_s": 26.663829462995636
+    },
+    {
+      "update": 3,
+      "reward": -1.892451158508154,
+      "gradient_norm": 2.3086072665022397,
+      "env_steps": 15360,
+      "wall_s": 40.1048880929884
+    },
+    {
+      "update": 4,
+      "reward": -1.8380434390934282,
+      "gradient_norm": 2.213679898067991,
+      "env_steps": 20480,
+      "wall_s": 53.182223729992984,
+      "val": {
+        "rmse_mm": 16.048274676432268,
+        "final_mm": 18.850357392651286,
+        "last10_max_mean_mm": 19.01814477804878,
+        "success_rate_1mm": 0.0
+      }
+    },
+    {
+      "update": 5,
+      "reward": -1.7997638399794293,
+      "gradient_norm": 2.1660792063950174,
+      "env_steps": 25600,
+      "wall_s": 71.79323665999982
+    },
+    {
+      "update": 6,
+      "reward": -1.7685231401657906,
+      "gradient_norm": 2.1220785423672197,
+      "env_steps": 30720,
+      "wall_s": 84.72114907798823
+    },
+    {
+      "update": 7,
+      "reward": -1.7202245590139158,
+      "gradient_norm": 2.1064606995778243,
+      "env_steps": 35840,
+      "wall_s": 97.74275494000176
+    },
+    {
+      "update": 8,
+      "reward": -1.6878886212089348,
+      "gradient_norm": 2.095110864462538,
+      "env_steps": 40960,
+      "wall_s": 110.83253876899835,
+      "val": {
+        "rmse_mm": 14.612969612224434,
+        "final_mm": 15.746041226353904,
+        "last10_max_mean_mm": 16.154272361868347,
+        "success_rate_1mm": 0.0
+      }
+    }
+  ],
+  "validation_curve": [
+    {
+      "update": 4,
+      "rmse_mm": 16.048274676432268,
+      "final_mm": 18.850357392651286,
+      "last10_max_mean_mm": 19.01814477804878,
+      "success_rate_1mm": 0.0
+    },
+    {
+      "update": 8,
+      "rmse_mm": 14.612969612224434,
+      "final_mm": 15.746041226353904,
+      "last10_max_mean_mm": 16.154272361868347,
+      "success_rate_1mm": 0.0
+    }
+  ],
+  "best_validation": {
+    "rmse_mm": 14.612969612224434,
+    "final_mm": 15.746041226353904,
+    "last10_max_mean_mm": 16.154272361868347,
+    "success_rate_1mm": 0.0
+  },
+  "training_cost": {
+    "optimizer_updates": 24,
+    "outer_updates": 8,
+    "env_steps": 40960,
+    "gradient_horizon": 2,
+    "gradient_mode": "truncated",
+    "wall_s": 118.63741452198883,
+    "env_steps_per_s": 345.25364671031565,
+    "peak_gpu_mib": 607.9267578125,
+    "peak_gpu_delta_mib": 596.56884765625,
+    "gpu_utilization_mean": null,
+    "gpu_utilization_max": null,
+    "device": "cuda"
+  }
+}

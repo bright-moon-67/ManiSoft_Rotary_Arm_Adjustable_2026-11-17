@@ -1,0 +1,155 @@
+{
+  "options": {
+    "algorithm": "bptt",
+    "task": "reach",
+    "sections": 3,
+    "envs": 1024,
+    "horizon": 5,
+    "updates": 100000,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cuda",
+    "dtype": "float64",
+    "seed": 0,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": "results/V0.7/run-20261222T0548/deploy/train_action_bptt_seed0/train",
+    "tracking_path": "circle",
+    "speed_m_s": null,
+    "path_length_m": null,
+    "initial_deformation": 0.0,
+    "switch_step": null,
+    "velocity_source": "true",
+    "activation_source": "action",
+    "train_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_split": "val",
+    "env_steps": 40960,
+    "wall_seconds": null,
+    "val_horizon": 15,
+    "eval_every": 4,
+    "best_output": true,
+    "resolved_val_horizon": 15
+  },
+  "ranges": {},
+  "validation_seed": 1000000,
+  "before": {
+    "rmse_mm": 12.451425221715983,
+    "final_mm": 9.378884367122758,
+    "max_mm": 16.043457462306396
+  },
+  "after": {
+    "rmse_mm": 11.067222003112049,
+    "final_mm": 9.808323185709183,
+    "max_mm": 14.372685799985142
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -2.258234196696942,
+      "gradient_norm": 1.6422987607888984,
+      "env_steps": 5120,
+      "wall_s": 13.525138363998849
+    },
+    {
+      "update": 2,
+      "reward": -2.1752170744392822,
+      "gradient_norm": 1.5496529517012647,
+      "env_steps": 10240,
+      "wall_s": 26.600972322004964
+    },
+    {
+      "update": 3,
+      "reward": -2.1122301901127734,
+      "gradient_norm": 1.4811279570520561,
+      "env_steps": 15360,
+      "wall_s": 39.69262779300334
+    },
+    {
+      "update": 4,
+      "reward": -2.042429071786912,
+      "gradient_norm": 1.3775676342869763,
+      "env_steps": 20480,
+      "wall_s": 52.62833852499898,
+      "val": {
+        "rmse_mm": 13.329707881312924,
+        "final_mm": 12.738289697058356,
+        "last10_max_mean_mm": 13.062714993719617,
+        "success_rate_1mm": 0.0
+      }
+    },
+    {
+      "update": 5,
+      "reward": -1.983686029786412,
+      "gradient_norm": 1.2971116215692484,
+      "env_steps": 25600,
+      "wall_s": 71.35527177300537
+    },
+    {
+      "update": 6,
+      "reward": -1.9237078037553772,
+      "gradient_norm": 1.1778268721826628,
+      "env_steps": 30720,
+      "wall_s": 84.36645569599932
+    },
+    {
+      "update": 7,
+      "reward": -1.8694484284440476,
+      "gradient_norm": 1.0738273450696516,
+      "env_steps": 35840,
+      "wall_s": 97.34320828299678
+    },
+    {
+      "update": 8,
+      "reward": -1.8353031393263106,
+      "gradient_norm": 0.9411040516874126,
+      "env_steps": 40960,
+      "wall_s": 110.26520018800511,
+      "val": {
+        "rmse_mm": 14.123846932674825,
+        "final_mm": 14.851352380085212,
+        "last10_max_mean_mm": 15.229300086752207,
+        "success_rate_1mm": 0.0
+      }
+    }
+  ],
+  "validation_curve": [
+    {
+      "update": 4,
+      "rmse_mm": 13.329707881312924,
+      "final_mm": 12.738289697058356,
+      "last10_max_mean_mm": 13.062714993719617,
+      "success_rate_1mm": 0.0
+    },
+    {
+      "update": 8,
+      "rmse_mm": 14.123846932674825,
+      "final_mm": 14.851352380085212,
+      "last10_max_mean_mm": 15.229300086752207,
+      "success_rate_1mm": 0.0
+    }
+  ],
+  "best_validation": {
+    "rmse_mm": 13.329707881312924,
+    "final_mm": 12.738289697058356,
+    "last10_max_mean_mm": 13.062714993719617,
+    "success_rate_1mm": 0.0
+  },
+  "training_cost": {
+    "optimizer_updates": 8,
+    "outer_updates": 8,
+    "env_steps": 40960,
+    "gradient_horizon": 5,
+    "gradient_mode": "checkpoint_recompute",
+    "wall_s": 118.1205673910008,
+    "env_steps_per_s": 346.7643349901535,
+    "peak_gpu_mib": 681.98046875,
+    "peak_gpu_delta_mib": 670.62255859375,
+    "gpu_utilization_mean": null,
+    "gpu_utilization_max": null,
+    "device": "cuda"
+  }
+}

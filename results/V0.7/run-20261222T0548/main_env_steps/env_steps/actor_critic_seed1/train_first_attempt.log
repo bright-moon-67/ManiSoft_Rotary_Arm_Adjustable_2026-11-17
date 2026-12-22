@@ -1,0 +1,20 @@
+/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/.venv-torch/bin/python examples/train_policy.py --algorithm actor_critic --task reach --sections 3 --envs 1024 --horizon 5 --updates 100000 --chunk 25 --device cuda --dtype float64 --seed 1 --train-dataset results/V0.7/eval_sets/targets.npz --val-dataset results/V0.7/eval_sets/targets.npz --val-split val --best-output --eval-every 4 --velocity-source true --activation-source sim --initial-deformation 0.0 --output results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed1/train --val-horizon 15 --env-steps 40960
+Traceback (most recent call last):
+  File "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/examples/train_policy.py", line 256, in <module>
+    main()
+  File "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/examples/train_policy.py", line 188, in main
+    reward, gradient = differentiable_update(env, policy, optimizer, obs, args.gamma, segment)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/learning.py", line 63, in differentiable_update
+    gradients.append(update(loss, optimizer, policy))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/learning.py", line 33, in update
+    loss.backward()
+  File "/opt/conda/lib/python3.12/site-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "/opt/conda/lib/python3.12/site-packages/torch/autograd/__init__.py", line 379, in backward
+    _engine_run_backward(
+  File "/opt/conda/lib/python3.12/site-packages/torch/autograd/graph.py", line 882, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.

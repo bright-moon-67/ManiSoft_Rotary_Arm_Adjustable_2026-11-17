@@ -1,0 +1,296 @@
+{
+  "device": "cpu",
+  "batch": 1,
+  "dtype": "float64",
+  "mode": "infer",
+  "chunk": null,
+  "sections": 3,
+  "horizon": 1,
+  "cycles": 1,
+  "warmup": 1,
+  "threads": 1,
+  "seed": 0,
+  "python": "3.12.13",
+  "torch": "2.12.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "notes": [
+    "CUDA kernels and timeline not applicable on CPU runs"
+  ],
+  "torch_profiler": {
+    "kernels": [],
+    "top_kernels_total_us": 0,
+    "device_event_total_us": 0,
+    "kernel_rows": 0
+  },
+  "timeline": {
+    "total_events": 181576,
+    "cpu_events": 181576,
+    "cuda_events": 0,
+    "kernels_per_cycle": 0.0,
+    "memcpy_memset_device_events_per_cycle": 0.0,
+    "synchronize_calls_per_cycle": 0.0,
+    "launch_api_calls_per_cycle": 0.0,
+    "annotation_cpu_elapsed_us_per_cycle": {
+      "control_cycle": 297906.82399999996,
+      "physics_substeps": 297837.848,
+      "actuator": 30813.87199999998,
+      "drift": 70724.68700000015,
+      "internal_force_torque": 102806.286,
+      "integration_boundary": 86558.51499999982
+    },
+    "annotation_device_span_us_per_cycle": {},
+    "annotation_calls_per_cycle": {
+      "control_cycle": 1.0,
+      "physics_substeps": 1.0,
+      "actuator": 250.0,
+      "drift": 250.0,
+      "internal_force_torque": 250.0,
+      "integration_boundary": 250.0
+    }
+  },
+  "annotations_enabled": true,
+  "cprofile_top": [
+    {
+      "function": "exp_map",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rotations.py",
+      "line": 5,
+      "calls": 500,
+      "self_s": 0.030774313,
+      "cumulative_s": 0.05900819
+    },
+    {
+      "function": "loads",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py",
+      "line": 16,
+      "calls": 250,
+      "self_s": 0.013775718000000001,
+      "cumulative_s": 0.057595228000000005
+    },
+    {
+      "function": "log_map",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rotations.py",
+      "line": 21,
+      "calls": 250,
+      "self_s": 0.013312697,
+      "cumulative_s": 0.019757946000000002
+    },
+    {
+      "function": "<built-in method torch.stack>",
+      "file": "~",
+      "line": 0,
+      "calls": 1006,
+      "self_s": 0.010988086000000001,
+      "cumulative_s": 0.010988086000000001
+    },
+    {
+      "function": "_drift",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py",
+      "line": 149,
+      "calls": 500,
+      "self_s": 0.010883107000000001,
+      "cumulative_s": 0.073378392
+    },
+    {
+      "function": "_integrate",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py",
+      "line": 156,
+      "calls": 1,
+      "self_s": 0.009850281,
+      "cumulative_s": 0.15521246600000002
+    },
+    {
+      "function": "update",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/actuator.py",
+      "line": 13,
+      "calls": 250,
+      "self_s": 0.007649216,
+      "cumulative_s": 0.011575808
+    },
+    {
+      "function": "elastic_torques",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py",
+      "line": 36,
+      "calls": 250,
+      "self_s": 0.005745812,
+      "cumulative_s": 0.013685728000000001
+    },
+    {
+      "function": "<built-in method torch._C._nn.pad>",
+      "file": "~",
+      "line": 0,
+      "calls": 1500,
+      "self_s": 0.00510879,
+      "cumulative_s": 0.00510879
+    },
+    {
+      "function": "<method 'square' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 2500,
+      "self_s": 0.004401885,
+      "cumulative_s": 0.004401885
+    },
+    {
+      "function": "<method 'sum' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1250,
+      "self_s": 0.003637644,
+      "cumulative_s": 0.003637644
+    },
+    {
+      "function": "<built-in method torch.rsub>",
+      "file": "~",
+      "line": 0,
+      "calls": 1000,
+      "self_s": 0.003394601,
+      "cumulative_s": 0.003394601
+    },
+    {
+      "function": "<built-in method torch.cat>",
+      "file": "~",
+      "line": 0,
+      "calls": 1752,
+      "self_s": 0.0031138800000000003,
+      "cumulative_s": 0.0031138800000000003
+    },
+    {
+      "function": "<built-in method torch.where>",
+      "file": "~",
+      "line": 0,
+      "calls": 1250,
+      "self_s": 0.003006176,
+      "cumulative_s": 0.003006176
+    },
+    {
+      "function": "matvec",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py",
+      "line": 12,
+      "calls": 500,
+      "self_s": 0.0027285150000000004,
+      "cumulative_s": 0.0037316460000000004
+    },
+    {
+      "function": "<built-in method torch.cross>",
+      "file": "~",
+      "line": 0,
+      "calls": 750,
+      "self_s": 0.002241812,
+      "cumulative_s": 0.002241812
+    },
+    {
+      "function": "<built-in method torch.zeros_like>",
+      "file": "~",
+      "line": 0,
+      "calls": 1250,
+      "self_s": 0.002083024,
+      "cumulative_s": 0.002083024
+    },
+    {
+      "function": "pad",
+      "file": "/opt/conda/lib/python3.12/site-packages/torch/nn/functional.py",
+      "line": 5374,
+      "calls": 1500,
+      "self_s": 0.002044081,
+      "cumulative_s": 0.008305478
+    },
+    {
+      "function": "<method 'expand' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1007,
+      "self_s": 0.001694112,
+      "cumulative_s": 0.001694112
+    },
+    {
+      "function": "<built-in method torch.eye>",
+      "file": "~",
+      "line": 0,
+      "calls": 500,
+      "self_s": 0.001604872,
+      "cumulative_s": 0.001604872
+    },
+    {
+      "function": "<method 'clamp_min' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 750,
+      "self_s": 0.0014883980000000002,
+      "cumulative_s": 0.0014883980000000002
+    },
+    {
+      "function": "<method 'repeat_interleave' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 251,
+      "self_s": 0.00148292,
+      "cumulative_s": 0.00148292
+    },
+    {
+      "function": "<method 'sin' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1000,
+      "self_s": 0.001441245,
+      "cumulative_s": 0.001441245
+    },
+    {
+      "function": "difference",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py",
+      "line": 8,
+      "calls": 500,
+      "self_s": 0.0013247040000000001,
+      "cumulative_s": 0.007193351000000001
+    },
+    {
+      "function": "wrapped",
+      "file": "/opt/conda/lib/python3.12/site-packages/torch/_tensor.py",
+      "line": 40,
+      "calls": 1004,
+      "self_s": 0.001291723,
+      "cumulative_s": 0.005489311
+    },
+    {
+      "function": "<method 'sqrt' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 750,
+      "self_s": 0.001255711,
+      "cumulative_s": 0.001255711
+    },
+    {
+      "function": "<method 'pow' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 500,
+      "self_s": 0.0012516810000000001,
+      "cumulative_s": 0.0012516810000000001
+    },
+    {
+      "function": "<method 'unbind' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 501,
+      "self_s": 0.0011293330000000002,
+      "cumulative_s": 0.0011293330000000002
+    },
+    {
+      "function": "<built-in method torch._C._linalg.linalg_vector_norm>",
+      "file": "~",
+      "line": 0,
+      "calls": 250,
+      "self_s": 0.000910072,
+      "cumulative_s": 0.000910072
+    },
+    {
+      "function": "<method 'transpose' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 750,
+      "self_s": 0.000808069,
+      "cumulative_s": 0.000808069
+    }
+  ],
+  "cprofile_total_self_s_per_cycle": 0.15682279300000002
+}

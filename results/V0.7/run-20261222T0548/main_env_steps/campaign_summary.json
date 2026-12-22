@@ -1,0 +1,57 @@
+{
+  "options": {
+    "output": "results/V0.7/run-20261222T0548/main_env_steps",
+    "dataset": "results/V0.7/eval_sets/targets.npz",
+    "methods": [
+      "actor_critic"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "budget_mode": "env_steps",
+    "env_steps": 40960,
+    "wall_seconds": 60.0,
+    "envs": 1024,
+    "horizon": 5,
+    "chunk": 25,
+    "eval_horizon": 15,
+    "val_horizon": 15,
+    "eval_every": 4,
+    "device": "cuda",
+    "dtype": "float64",
+    "task": "reach",
+    "ranges": null,
+    "velocity_source": "true",
+    "activation_source": "sim",
+    "initial_deformation": 0.0,
+    "group": "env_steps"
+  },
+  "runs": [
+    {
+      "method": "actor_critic",
+      "seed": 0,
+      "run_dir": "results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed0",
+      "status": "ok",
+      "weights": "results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed0/train/best_policy.pt",
+      "eval_exit_code": 0
+    },
+    {
+      "method": "actor_critic",
+      "seed": 1,
+      "run_dir": "results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed1",
+      "status": "ok",
+      "weights": "results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed1/train/best_policy.pt",
+      "eval_exit_code": 0
+    },
+    {
+      "method": "actor_critic",
+      "seed": 2,
+      "run_dir": "results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed2",
+      "status": "ok",
+      "weights": "results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed2/train/best_policy.pt",
+      "eval_exit_code": 0
+    }
+  ]
+}

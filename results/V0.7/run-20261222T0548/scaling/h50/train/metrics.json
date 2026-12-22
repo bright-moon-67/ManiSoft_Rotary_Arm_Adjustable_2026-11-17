@@ -1,0 +1,93 @@
+{
+  "options": {
+    "algorithm": "bptt",
+    "task": "reach",
+    "sections": 3,
+    "envs": 1024,
+    "horizon": 50,
+    "updates": 1,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cuda",
+    "dtype": "float64",
+    "seed": 0,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": "results/V0.7/run-20261222T0548/scaling/h50/train",
+    "tracking_path": "circle",
+    "speed_m_s": null,
+    "path_length_m": null,
+    "initial_deformation": 0.0,
+    "switch_step": null,
+    "velocity_source": "true",
+    "activation_source": "sim",
+    "train_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_split": "val",
+    "env_steps": null,
+    "wall_seconds": null,
+    "val_horizon": 15,
+    "eval_every": 1,
+    "best_output": true,
+    "resolved_val_horizon": 15
+  },
+  "ranges": {},
+  "validation_seed": 1000000,
+  "before": {
+    "rmse_mm": 11.158552177115135,
+    "final_mm": 10.83516364748229,
+    "max_mm": 16.043457462306396
+  },
+  "after": {
+    "rmse_mm": 10.406026407988096,
+    "final_mm": 9.730176208990484,
+    "max_mm": 16.10078327292209
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -17.884356812618506,
+      "gradient_norm": 29.056272842465738,
+      "env_steps": 51200,
+      "wall_s": 136.263035838012,
+      "val": {
+        "rmse_mm": 12.873697677204929,
+        "final_mm": 10.467266854726455,
+        "last10_max_mean_mm": 11.566260176819572,
+        "success_rate_1mm": 0.0
+      }
+    }
+  ],
+  "validation_curve": [
+    {
+      "update": 1,
+      "rmse_mm": 12.873697677204929,
+      "final_mm": 10.467266854726455,
+      "last10_max_mean_mm": 11.566260176819572,
+      "success_rate_1mm": 0.0
+    }
+  ],
+  "best_validation": {
+    "rmse_mm": 12.873697677204929,
+    "final_mm": 10.467266854726455,
+    "last10_max_mean_mm": 11.566260176819572,
+    "success_rate_1mm": 0.0
+  },
+  "training_cost": {
+    "optimizer_updates": 1,
+    "outer_updates": 1,
+    "env_steps": 51200,
+    "gradient_horizon": 50,
+    "gradient_mode": "checkpoint_recompute",
+    "wall_s": 165.07173522000085,
+    "env_steps_per_s": 310.16818192262133,
+    "peak_gpu_mib": 1832.0068359375,
+    "peak_gpu_delta_mib": 1813.89892578125,
+    "gpu_utilization_mean": null,
+    "gpu_utilization_max": null,
+    "device": "cuda"
+  }
+}

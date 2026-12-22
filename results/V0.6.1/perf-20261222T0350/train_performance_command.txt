@@ -1,0 +1,1 @@
+OMP_NUM_THREADS=1 MPLBACKEND=Agg .venv-torch/bin/python benchmarks/train_performance.py --batch 1024 --sections 3 --horizon 1 5 10 25 --mode direct checkpoint --chunk 10 25 --device cuda --dtype float64 --warmup 1 --repeat 2 --seed 0 --threads 1 --output results/V0.6.1/perf-20261222T0350/train_performance.json

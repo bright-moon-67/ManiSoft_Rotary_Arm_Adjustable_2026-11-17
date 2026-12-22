@@ -1,0 +1,57 @@
+{
+  "seed": 20261222,
+  "generation": {
+    "type": "uniform box plus center/axis extremes",
+    "bounds_mm": [
+      0.0,
+      16.0,
+      -12.0,
+      4.0,
+      -27.5,
+      -11.5
+    ],
+    "count": 647
+  },
+  "reachability": {
+    "method": "Adam on per-step command trajectory through differentiable simulator",
+    "threshold_mm": 1.0,
+    "steps": 10,
+    "iterations": 11,
+    "planned_iterations": 15,
+    "stop_reachable": 260,
+    "init_logit": -1.5,
+    "chunk": 0,
+    "lr": 0.3,
+    "device": "cuda",
+    "dtype": "float32",
+    "reachable_count": 267,
+    "mean_error_mm": 0.6754115223884583,
+    "loss_history": [
+      11.705673217773438,
+      8.393050193786621,
+      5.652006149291992,
+      4.214205265045166,
+      3.3563501834869385,
+      2.8595449924468994,
+      2.729243755340576,
+      2.6452341079711914,
+      2.593836784362793,
+      2.471763849258423,
+      2.307528018951416
+    ]
+  },
+  "splits": {
+    "train": 137,
+    "val": 30,
+    "test": 100
+  },
+  "test_coverage": {
+    "radial_mm_min": 0.0,
+    "radial_mm_max": 13.013183025059913,
+    "radial_mm_mean": 7.794861145373193,
+    "positive_x": 24,
+    "negative_x": 76,
+    "positive_y": 70,
+    "negative_y": 30
+  }
+}

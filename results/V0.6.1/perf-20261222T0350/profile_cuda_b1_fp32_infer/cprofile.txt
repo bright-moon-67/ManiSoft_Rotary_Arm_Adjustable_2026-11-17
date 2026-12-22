@@ -1,0 +1,68 @@
+         37175 function calls in 0.527 seconds
+
+   Ordered by: internal time
+   List reduced from 104 to 60 due to restriction <60>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      500    0.100    0.000    0.188    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rotations.py:5(exp_map)
+      250    0.055    0.000    0.203    0.001 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py:16(loads)
+      250    0.038    0.000    0.062    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rotations.py:21(log_map)
+        1    0.032    0.032    0.515    0.515 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:156(_integrate)
+      500    0.030    0.000    0.230    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:149(_drift)
+     1500    0.026    0.000    0.026    0.000 {built-in method torch._C._nn.pad}
+      250    0.025    0.000    0.037    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/actuator.py:13(update)
+      250    0.024    0.000    0.054    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py:36(elastic_torques)
+     2500    0.022    0.000    0.022    0.000 {method 'square' of 'torch._C.TensorBase' objects}
+     1752    0.017    0.000    0.017    0.000 {built-in method torch.cat}
+     1250    0.014    0.000    0.014    0.000 {method 'sum' of 'torch._C.TensorBase' objects}
+     1250    0.014    0.000    0.014    0.000 {built-in method torch.where}
+     1250    0.013    0.000    0.013    0.000 {built-in method torch.zeros_like}
+     1006    0.013    0.000    0.013    0.000 {built-in method torch.stack}
+      500    0.010    0.000    0.010    0.000 {built-in method torch.eye}
+     1000    0.010    0.000    0.010    0.000 {built-in method torch.rsub}
+        6    0.009    0.002    0.010    0.002 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:102(scalar)
+      500    0.009    0.000    0.010    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py:12(matvec)
+     1000    0.008    0.000    0.008    0.000 {method 'sin' of 'torch._C.TensorBase' objects}
+      750    0.008    0.000    0.008    0.000 {built-in method torch.cross}
+      750    0.007    0.000    0.007    0.000 {method 'clamp_min' of 'torch._C.TensorBase' objects}
+      750    0.006    0.000    0.006    0.000 {method 'sqrt' of 'torch._C.TensorBase' objects}
+      500    0.005    0.000    0.005    0.000 {method 'pow' of 'torch._C.TensorBase' objects}
+      500    0.005    0.000    0.026    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py:8(difference)
+      251    0.004    0.000    0.004    0.000 {method 'repeat_interleave' of 'torch._C.TensorBase' objects}
+      250    0.003    0.000    0.003    0.000 {built-in method torch._C._linalg.linalg_vector_norm}
+      250    0.002    0.000    0.002    0.000 {built-in method torch.atan2}
+     1500    0.002    0.000    0.030    0.000 /opt/conda/lib/python3.12/site-packages/torch/nn/functional.py:5374(pad)
+     1007    0.002    0.000    0.002    0.000 {method 'expand' of 'torch._C.TensorBase' objects}
+     1004    0.001    0.000    0.013    0.000 /opt/conda/lib/python3.12/site-packages/torch/_tensor.py:40(wrapped)
+      501    0.001    0.000    0.001    0.000 {method 'unbind' of 'torch._C.TensorBase' objects}
+      750    0.001    0.000    0.001    0.000 {method 'transpose' of 'torch._C.TensorBase' objects}
+      500    0.001    0.000    0.001    0.000 {method 'squeeze' of 'torch._C.TensorBase' objects}
+      506    0.001    0.000    0.001    0.000 {method 'reshape' of 'torch._C.TensorBase' objects}
+     1000    0.001    0.000    0.011    0.000 /opt/conda/lib/python3.12/site-packages/torch/_tensor.py:1114(__rsub__)
+      250    0.001    0.000    0.001    0.000 {method 'diagonal' of 'torch._C.TensorBase' objects}
+      500    0.001    0.000    0.001    0.000 {method 'unsqueeze' of 'torch._C.TensorBase' objects}
+     1500    0.001    0.000    0.001    0.000 /opt/conda/lib/python3.12/site-packages/torch/__init__.py:1536(are_deterministic_algorithms_enabled)
+        1    0.000    0.000    0.011    0.011 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:101(_material)
+        7    0.000    0.000    0.000    0.000 {built-in method torch.isfinite}
+     1500    0.000    0.000    0.000    0.000 {built-in method torch._C._has_torch_function_unary}
+     1500    0.000    0.000    0.000    0.000 {built-in method torch._C._get_deterministic_algorithms}
+     1004    0.000    0.000    0.000    0.000 {built-in method torch._C._has_torch_function}
+        9    0.000    0.000    0.000    0.000 {built-in method torch.as_tensor}
+        8    0.000    0.000    0.000    0.000 {method 'all' of 'torch._C.TensorBase' objects}
+     1503    0.000    0.000    0.000    0.000 /opt/conda/lib/python3.12/site-packages/torch/_jit_internal.py:104(is_scripting)
+     1002    0.000    0.000    0.000    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:41(_mark)
+     1002    0.000    0.000    0.000    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:28(__exit__)
+     1002    0.000    0.000    0.000    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:25(__enter__)
+        4    0.000    0.000    0.000    0.000 {method 'reciprocal' of 'torch._C.TensorBase' objects}
+        1    0.000    0.000    0.000    0.000 /opt/conda/lib/python3.12/site-packages/torch/autograd/grad_mode.py:289(__enter__)
+        1    0.000    0.000    0.000    0.000 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:178(_command)
+        1    0.000    0.000    0.526    0.526 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:208(rollout)
+        4    0.000    0.000    0.000    0.000 /opt/conda/lib/python3.12/site-packages/torch/_tensor.py:1118(__rdiv__)
+        1    0.000    0.000    0.000    0.000 {built-in method torch.expm1}
+        2    0.000    0.000    0.000    0.000 {built-in method torch.exp}
+        1    0.000    0.000    0.000    0.000 /opt/conda/lib/python3.12/site-packages/torch/autograd/grad_mode.py:284(__new__)
+        1    0.000    0.000    0.527    0.527 /opt/conda/lib/python3.12/site-packages/torch/autograd/grad_mode.py:293(__exit__)
+        1    0.000    0.000    0.000    0.000 /opt/conda/lib/python3.12/site-packages/torch/_tensor.py:1203(__iter__)
+        1    0.000    0.000    0.515    0.515 /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py:195(_advance)
+
+

@@ -1,0 +1,58 @@
+{
+  "source": "PyTorch",
+  "active": [
+    "youngs_modulus_pa"
+  ],
+  "nominal": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "truth": {
+    "youngs_modulus_pa": 1760000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "fitted": {
+    "youngs_modulus_pa": 1760000.0000000335,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "relative_error": {
+    "youngs_modulus_pa": 1.9095836023552692e-14
+  },
+  "singular_values": [
+    30.106012649213664
+  ],
+  "unreliable": [],
+  "training_sse_mm2": [
+    14.759473350050094,
+    0.41155328213309017,
+    0.002015743519754457,
+    1.4502459663524602e-07,
+    6.737895235408765e-16,
+    2.983171490268275e-24
+  ],
+  "validation_before_mm": 0.945366103736284,
+  "validation_after_mm": 5.338241102083047e-13,
+  "converged": true,
+  "status": "`gtol` termination condition is satisfied."
+}

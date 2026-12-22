@@ -1,0 +1,34 @@
+{
+  "options": {
+    "algorithm": "ppo",
+    "task": "random_reach",
+    "sections": 3,
+    "envs": 4,
+    "horizon": 3,
+    "updates": 0,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cpu",
+    "dtype": "float64",
+    "seed": 42,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": "results/learning/random_reach/ppo/policy.pt",
+    "output": "results/server-M4ILixOh/ppo"
+  },
+  "ranges": {},
+  "validation_seed": 1000042,
+  "before": {
+    "rmse_mm": 18.958213735933043,
+    "final_mm": 16.662011462847136,
+    "max_mm": 24.429228809670157
+  },
+  "after": {
+    "rmse_mm": 18.958213735933043,
+    "final_mm": 16.662011462847136,
+    "max_mm": 24.429228809670157
+  },
+  "history": []
+}

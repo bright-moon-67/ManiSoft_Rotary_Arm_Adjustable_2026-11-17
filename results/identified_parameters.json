@@ -1,0 +1,377 @@
+{
+  "ID01": {
+    "source": "PyTorch",
+    "active": [
+      "youngs_modulus_pa"
+    ],
+    "nominal": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "truth": {
+      "youngs_modulus_pa": 1760000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "fitted": {
+      "youngs_modulus_pa": 1760000.0000000335,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "relative_error": {
+      "youngs_modulus_pa": 1.9095836023552692e-14
+    },
+    "singular_values": [
+      30.106012649213664
+    ],
+    "unreliable": [],
+    "training_sse_mm2": [
+      14.759473350050094,
+      0.41155328213309017,
+      0.002015743519754457,
+      1.4502459663524602e-07,
+      6.737895235408765e-16,
+      2.983171490268275e-24
+    ],
+    "validation_before_mm": 0.945366103736284,
+    "validation_after_mm": 5.338241102083047e-13,
+    "converged": true,
+    "status": "`gtol` termination condition is satisfied."
+  },
+  "ID06": {
+    "source": "PyElastica",
+    "active": [
+      "youngs_modulus_pa",
+      "chamber_time_constant_s",
+      "damping",
+      "max_length_ratio",
+      "section_bending_scales[0]",
+      "section_bending_scales[1]",
+      "section_bending_scales[2]"
+    ],
+    "nominal": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "truth": {
+      "youngs_modulus_pa": 1760000.0,
+      "chamber_time_constant_s": 0.11599999999999999,
+      "damping": 8.4,
+      "max_length_ratio": 1.46,
+      "section_bending_scales": [
+        1.12,
+        0.02125,
+        0.028999999999999998
+      ]
+    },
+    "fitted": {
+      "youngs_modulus_pa": 1759999.9999895552,
+      "chamber_time_constant_s": 0.11599999999746845,
+      "damping": 8.400000002166506,
+      "max_length_ratio": 1.459999999993355,
+      "section_bending_scales": [
+        1.1199999999951358,
+        0.021249998581269983,
+        0.029000008320743828
+      ]
+    },
+    "relative_error": {
+      "youngs_modulus_pa": 5.934475133528849e-12,
+      "chamber_time_constant_s": 2.1823765017359165e-11,
+      "damping": 2.579174651629046e-10,
+      "max_length_ratio": 1.4445666884910224e-11,
+      "section_bending_scales[0]": 4.343192472333612e-12,
+      "section_bending_scales[1]": 6.676376551606467e-08,
+      "section_bending_scales[2]": 2.8692220088721854e-07
+    },
+    "singular_values": [
+      71.10754071157073,
+      22.372780559994855,
+      4.187106939103303,
+      1.709599925950631,
+      0.24567521912443455,
+      0.008879831829710543,
+      0.0030911099968210214
+    ],
+    "unreliable": [],
+    "training_sse_mm2": [
+      112.55305549709409,
+      6.327331118348797,
+      0.09229116793899479,
+      0.010041711226419968,
+      0.00011743561126416853,
+      4.955968771675402e-07,
+      1.5326056902553666e-08,
+      1.378119854320578e-10,
+      1.6641642257887257e-14,
+      1.5933587728733904e-18
+    ],
+    "validation_before_mm": 3.733416617123546,
+    "validation_after_mm": 7.792553787996351e-10,
+    "converged": true,
+    "status": "`gtol` termination condition is satisfied."
+  },
+  "ID02": {
+    "source": "PyTorch",
+    "active": [
+      "chamber_time_constant_s"
+    ],
+    "nominal": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "truth": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.11599999999999999,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "fitted": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.11600000000000057,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "relative_error": {
+      "chamber_time_constant_s": 4.884981308350689e-15
+    },
+    "singular_values": [
+      34.97487949021208
+    ],
+    "unreliable": [],
+    "training_sse_mm2": [
+      37.675662074299595,
+      2.859271978934445,
+      0.04561086266593774,
+      1.911686943264232e-05,
+      3.644995419618973e-12,
+      7.895797854298474e-24
+    ],
+    "validation_before_mm": 2.1403362000086417,
+    "validation_after_mm": 8.33531250833519e-13,
+    "converged": true,
+    "status": "`gtol` termination condition is satisfied."
+  },
+  "ID03": {
+    "source": "PyTorch",
+    "active": [
+      "damping"
+    ],
+    "nominal": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "truth": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 8.4,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "fitted": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 8.39999999957968,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "relative_error": {
+      "damping": 5.003797376446073e-11
+    },
+    "singular_values": [
+      1.9519274564388225
+    ],
+    "unreliable": [],
+    "training_sse_mm2": [
+      0.2199461339835837,
+      0.024322274160131243,
+      0.0009784681035736322,
+      3.4498704808077915e-06,
+      5.440955316345954e-11,
+      1.3756891288922516e-20
+    ],
+    "validation_before_mm": 0.1777493275116819,
+    "validation_after_mm": 4.670617290583338e-11,
+    "converged": true,
+    "status": "`gtol` termination condition is satisfied."
+  },
+  "ID04": {
+    "source": "PyElastica",
+    "active": [
+      "section_bending_scales[0]",
+      "section_bending_scales[1]",
+      "section_bending_scales[2]"
+    ],
+    "nominal": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "truth": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.12,
+        0.02125,
+        0.028999999999999998
+      ]
+    },
+    "fitted": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.1199999997270915,
+        0.021249999590769876,
+        0.029000004860146773
+      ]
+    },
+    "relative_error": {
+      "section_bending_scales[0]": 2.436684187756555e-10,
+      "section_bending_scales[1]": 1.925788817302987e-08,
+      "section_bending_scales[2]": 1.675912679743874e-07
+    },
+    "singular_values": [
+      1.3975957353026411,
+      0.029945595274960282,
+      0.005269300287082082
+    ],
+    "unreliable": [],
+    "training_sse_mm2": [
+      0.029509018443663177,
+      0.0011156502545213566,
+      3.6379155588480636e-06,
+      7.62306104890774e-09,
+      5.24496127950311e-13,
+      1.0190423500671203e-18
+    ],
+    "validation_before_mm": 0.05928717796608493,
+    "validation_after_mm": 8.582837610019503e-10,
+    "converged": true,
+    "status": "`gtol` termination condition is satisfied."
+  },
+  "ID05": {
+    "source": "PyElastica",
+    "active": [
+      "max_length_ratio"
+    ],
+    "nominal": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.5,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "truth": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.46,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "fitted": {
+      "youngs_modulus_pa": 2000000.0,
+      "chamber_time_constant_s": 0.1,
+      "damping": 7.0,
+      "max_length_ratio": 1.4600000000001452,
+      "section_bending_scales": [
+        1.0,
+        0.025,
+        0.025
+      ]
+    },
+    "relative_error": {
+      "max_length_ratio": 3.155253835984695e-13
+    },
+    "singular_values": [
+      67.04084970683982
+    ],
+    "unreliable": [],
+    "training_sse_mm2": [
+      28.807742512838203,
+      0.5519464148946384,
+      0.0003492542869121923,
+      1.5463021929800173e-10,
+      2.483774440321228e-18
+    ],
+    "validation_before_mm": 1.8725460927132678,
+    "validation_after_mm": 6.763281270658205e-10,
+    "converged": true,
+    "status": "`gtol` termination condition is satisfied."
+  }
+}

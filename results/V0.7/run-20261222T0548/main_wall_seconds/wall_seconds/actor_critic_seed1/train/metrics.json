@@ -1,0 +1,121 @@
+{
+  "options": {
+    "algorithm": "actor_critic",
+    "task": "reach",
+    "sections": 3,
+    "envs": 1024,
+    "horizon": 5,
+    "updates": 100000,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cuda",
+    "dtype": "float64",
+    "seed": 1,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": "results/V0.7/run-20261222T0548/main_wall_seconds/wall_seconds/actor_critic_seed1/train",
+    "tracking_path": "circle",
+    "speed_m_s": null,
+    "path_length_m": null,
+    "initial_deformation": 0.0,
+    "switch_step": null,
+    "velocity_source": "true",
+    "activation_source": "sim",
+    "train_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_dataset": "results/V0.7/eval_sets/targets.npz",
+    "val_split": "val",
+    "env_steps": null,
+    "wall_seconds": 60.0,
+    "val_horizon": 15,
+    "eval_every": 4,
+    "best_output": true,
+    "resolved_val_horizon": 15
+  },
+  "ranges": {},
+  "validation_seed": 1000001,
+  "before": {
+    "rmse_mm": 12.121866558586818,
+    "final_mm": 9.079326934112679,
+    "max_mm": 15.912777519183473
+  },
+  "after": {
+    "rmse_mm": 11.108484545247487,
+    "final_mm": 11.664848096981824,
+    "max_mm": 13.483348148492524
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -2.1452233295024103,
+      "gradient_norm": 2.6011745586691273,
+      "env_steps": 5120,
+      "wall_s": 13.616429831003188
+    },
+    {
+      "update": 2,
+      "reward": -1.9858320868587755,
+      "gradient_norm": 2.409496177182283,
+      "env_steps": 10240,
+      "wall_s": 26.760041853995062
+    },
+    {
+      "update": 3,
+      "reward": -1.892451158508154,
+      "gradient_norm": 2.3086072665022397,
+      "env_steps": 15360,
+      "wall_s": 39.86980271700304
+    },
+    {
+      "update": 4,
+      "reward": -1.8380434390934282,
+      "gradient_norm": 2.213679898067991,
+      "env_steps": 20480,
+      "wall_s": 53.28461529299966,
+      "val": {
+        "rmse_mm": 16.048274676432268,
+        "final_mm": 18.850357392651286,
+        "last10_max_mean_mm": 19.01814477804878,
+        "success_rate_1mm": 0.0
+      }
+    },
+    {
+      "update": 5,
+      "reward": -1.7997638399794293,
+      "gradient_norm": 2.1660792063950174,
+      "env_steps": 25600,
+      "wall_s": 72.60201252199477
+    }
+  ],
+  "validation_curve": [
+    {
+      "update": 4,
+      "rmse_mm": 16.048274676432268,
+      "final_mm": 18.850357392651286,
+      "last10_max_mean_mm": 19.01814477804878,
+      "success_rate_1mm": 0.0
+    }
+  ],
+  "best_validation": {
+    "rmse_mm": 16.048274676432268,
+    "final_mm": 18.850357392651286,
+    "last10_max_mean_mm": 19.01814477804878,
+    "success_rate_1mm": 0.0
+  },
+  "training_cost": {
+    "optimizer_updates": 15,
+    "outer_updates": 5,
+    "env_steps": 25600,
+    "gradient_horizon": 2,
+    "gradient_mode": "truncated",
+    "wall_s": 74.75489225599449,
+    "env_steps_per_s": 342.45250347407426,
+    "peak_gpu_mib": 607.9267578125,
+    "peak_gpu_delta_mib": 596.56884765625,
+    "gpu_utilization_mean": null,
+    "gpu_utilization_max": null,
+    "device": "cuda"
+  }
+}

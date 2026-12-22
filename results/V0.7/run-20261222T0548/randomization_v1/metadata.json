@@ -1,0 +1,36 @@
+{
+  "version": "v1-2026-12-22",
+  "description": "Versioned simulation randomization ranges for V0.7. All values are simulation assumptions; no measured hardware distributions are available yet.",
+  "units": {
+    "noise_std_m": "m (tip position measurement standard deviation)",
+    "noise_bias_std_m": "m (constant per-episode tip measurement bias standard deviation)",
+    "noise_drift_std_m": "m per control step (linear measurement drift standard deviation)",
+    "velocity_noise_std_m_s": "m/s (tip velocity observation noise standard deviation)",
+    "delay_steps": "integer control periods (base command delay)",
+    "delay_jitter_steps": "integer control periods (uniform per-step additional delay)",
+    "youngs_modulus_pa": "Pa (uniform multiplicative variation around arm_config nominal)",
+    "section_mass_kg": "kg per segment",
+    "section_stiffness_factors": "dimensionless per-section multiplier of nominal section_bending_scales",
+    "damping": "1/s",
+    "chamber_time_constant_s": "s (first-order actuator lag)",
+    "max_length_ratio": "dimensionless",
+    "drive_gain": "dimensionless per channel",
+    "payload_kg": "kg (point mass at the final node)"
+  },
+  "sources": {
+    "sensor_noise": "assumption; to be calibrated from static sampling on hardware",
+    "communication_delay": "assumption; integer period delay and per-step jitter, timestamps to be measured on hardware",
+    "material_drive": "assumption; broad uniform interval around nominal arm_config values",
+    "payload": "assumption; 0-20 g tip payload range used for holdout tests",
+    "actuator_hysteresis": "not modelled; pending hardware ascent/descent round-trip measurement"
+  },
+  "correlations": "independent uniform sampling per environment and parameter, fixed by indexed seeds",
+  "nominal": {
+    "youngs_modulus_pa": 2000000.0,
+    "section_mass_kg": 0.5,
+    "section_bending_scales": [1.0, 0.025, 0.025],
+    "damping": 7.0,
+    "chamber_time_constant_s": 0.1,
+    "max_length_ratio": 1.5
+  }
+}

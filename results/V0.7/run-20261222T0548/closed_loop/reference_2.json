@@ -1,0 +1,13 @@
+{
+  "horizon": 15,
+  "target_mm": [
+    9.262,
+    -1.162,
+    -433.915
+  ],
+  "rmse_mm": 11.652670049601973,
+  "final_mm": 8.817344012829697,
+  "last10_max_mm": 10.779248133556367,
+  "success_1mm": false,
+  "source": "original PyElastica closed loop, numpy actor"
+}

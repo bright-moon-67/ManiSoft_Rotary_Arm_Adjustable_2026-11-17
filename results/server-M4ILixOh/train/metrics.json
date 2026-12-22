@@ -1,0 +1,50 @@
+{
+  "options": {
+    "algorithm": "bptt",
+    "task": "random_reach",
+    "sections": 3,
+    "envs": 4,
+    "horizon": 3,
+    "updates": 3,
+    "segment": 2,
+    "chunk": 25,
+    "device": "cuda",
+    "dtype": "float64",
+    "seed": 42,
+    "lr": 0.003,
+    "gamma": 0.99,
+    "target_mm": null,
+    "ranges": null,
+    "load": null,
+    "output": "results/server-M4ILixOh/train"
+  },
+  "ranges": {},
+  "validation_seed": 1000042,
+  "before": {
+    "rmse_mm": 15.53427477870313,
+    "final_mm": 13.205281385104737,
+    "max_mm": 23.002293657151878
+  },
+  "after": {
+    "rmse_mm": 14.876352588293724,
+    "final_mm": 12.508578980591453,
+    "max_mm": 22.333801452294896
+  },
+  "history": [
+    {
+      "update": 1,
+      "reward": -2.0442130875656614,
+      "gradient_norm": 1.3255688515080724
+    },
+    {
+      "update": 2,
+      "reward": -1.510303626818307,
+      "gradient_norm": 1.2607965496092828
+    },
+    {
+      "update": 3,
+      "reward": -1.2786153227726496,
+      "gradient_norm": 0.9802770762778288
+    }
+  ]
+}

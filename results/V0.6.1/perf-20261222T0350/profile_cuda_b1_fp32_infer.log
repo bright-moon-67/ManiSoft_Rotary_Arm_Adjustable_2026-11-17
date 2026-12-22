@@ -1,0 +1,65 @@
+/opt/conda/lib/python3.12/site-packages/torch/profiler/profiler.py:272: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+USDT:2026-12-22 04:14:26 149461:149461 ActivityProfilerController.cpp:415] profiler_start
+USDT:2026-12-22 04:14:27 149461:149461 ActivityProfilerController.cpp:455] profiler_stop
+{
+  "torch_profiler": {
+    "kernels": [
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>)",
+        "count": 5001,
+        "total_us": 5131.368999999622,
+        "kind": "kernel",
+        "per_cycle_us": 5131.368999999622,
+        "avg_us": 1.026068586282668
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "count": 3253,
+        "total_us": 4103.759999998136,
+        "kind": "kernel",
+        "per_cycle_us": 4103.759999998136,
+        "avg_us": 1.2615308945582957
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+        "count": 3512,
+        "total_us": 3661.9979999984553,
+        "kind": "kernel",
+        "per_cycle_us": 3661.9979999984553,
+        "avg_us": 1.0427101366738198
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+        "count": 3001,
+        "total_us": 3117.8070000015455,
+        "kind": "kernel",
+        "per_cycle_us": 3117.8070000015455,
+        "avg_us": 1.0389226924363697
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<float>, std::array<char*, 1ul> >(int, at::native::FillFunctor<float>, std::array<char*, 1ul>)",
+        "count": 3250,
+        "total_us": 2948.352000001836,
+        "kind": "kernel",
+        "per_cycle_us": 2948.352000001836,
+        "avg_us": 0.9071852307697957
+      },
+      {
+        "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4>)",
+        "count": 1250,
+        "total_us": 2648.2410000002947,
+        "kind": "kernel",
+        "per_cycle_us": 2648.2410000002947,
+        "avg_us": 2.118592800000236
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 3, 64, 64>(at::native::(anonymous namespace)::OpaqueType<4u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 64, 64>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "count": 1001,
+        "total_us": 2593.764000000848,
+        "kind": "kernel",
+        "per_cycle_us": 2593.764000000848,
+        "avg_us": 2.5911728271736743
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::pow_tensor_scalar_kerne

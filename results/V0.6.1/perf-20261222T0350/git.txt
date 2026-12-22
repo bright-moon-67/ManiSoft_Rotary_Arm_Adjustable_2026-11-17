@@ -1,0 +1,25 @@
+date: 2026-12-22T03:50:53+00:00
+cwd: /root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17
+git_head: 29848c5d4a2a6ac13db4709bc26a318d4ffdb6e0
+git_status:
+ M .gitignore
+ M ui/scene.js
+?? AGENTS.md
+?? benchmarks/
+?? datasets/
+?? diffmanisoft/
+?? docs/
+?? examples/
+?? reach_server.py
+?? reference/
+?? results/
+?? start_diff_ui.cmd
+?? start_mpc.cmd
+?? start_reach.cmd
+?? ui/motions.js
+?? ui/mpc.html
+?? ui/reach.css
+?? ui/reach.html
+?? ui/reach.js
+?? ui/replay.html
+?? ui/replay.js

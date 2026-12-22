@@ -1,0 +1,6 @@
+{
+  "noise_std_m": [0.0, 0.0003],
+  "noise_bias_std_m": [0.0, 0.0002],
+  "noise_drift_std_m": [0.0, 0.00002],
+  "velocity_noise_std_m_s": [0.0, 0.005]
+}

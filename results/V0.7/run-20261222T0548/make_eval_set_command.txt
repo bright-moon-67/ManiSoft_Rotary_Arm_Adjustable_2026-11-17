@@ -1,0 +1,1 @@
+OMP_NUM_THREADS=1 MPLBACKEND=Agg .venv-torch/bin/python examples/make_eval_set.py --count 640 --seed 20261222 --bounds-mm 0 16 -12 4 -27.5 -11.5 --test 100 --val 30 --threshold-mm 1.0 --steps 10 --iterations 15 --stop-reachable 260 --init-logit -1.5 --chunk 0 --lr 0.3 --device cuda --dtype float32 --output results/V0.7/eval_sets

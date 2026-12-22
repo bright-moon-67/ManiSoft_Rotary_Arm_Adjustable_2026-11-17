@@ -1,0 +1,15 @@
+{
+  "noise_std_m": [0.0005, 0.001],
+  "noise_bias_std_m": [0.0004, 0.0008],
+  "velocity_noise_std_m_s": [0.01, 0.02],
+  "delay_steps": [3, 4],
+  "delay_jitter_steps": [1, 2],
+  "youngs_modulus_pa": [1400000.0, 1700000.0],
+  "section_mass_kg": [0.6, 0.7],
+  "section_stiffness_factors": [0.5, 0.7],
+  "damping": [3.5, 5.0],
+  "chamber_time_constant_s": [0.15, 0.25],
+  "max_length_ratio": [1.25, 1.35],
+  "drive_gain": [0.75, 0.85],
+  "payload_kg": [0.03, 0.05]
+}

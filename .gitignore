@@ -1,4 +1,5 @@
 .venv/
+.venv-torch/
 __pycache__/
 *.py[cod]
 *.nbc

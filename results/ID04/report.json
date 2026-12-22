@@ -1,0 +1,64 @@
+{
+  "source": "PyElastica",
+  "active": [
+    "section_bending_scales[0]",
+    "section_bending_scales[1]",
+    "section_bending_scales[2]"
+  ],
+  "nominal": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "truth": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.12,
+      0.02125,
+      0.028999999999999998
+    ]
+  },
+  "fitted": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.1199999997270915,
+      0.021249999590769876,
+      0.029000004860146773
+    ]
+  },
+  "relative_error": {
+    "section_bending_scales[0]": 2.436684187756555e-10,
+    "section_bending_scales[1]": 1.925788817302987e-08,
+    "section_bending_scales[2]": 1.675912679743874e-07
+  },
+  "singular_values": [
+    1.3975957353026411,
+    0.029945595274960282,
+    0.005269300287082082
+  ],
+  "unreliable": [],
+  "training_sse_mm2": [
+    0.029509018443663177,
+    0.0011156502545213566,
+    3.6379155588480636e-06,
+    7.62306104890774e-09,
+    5.24496127950311e-13,
+    1.0190423500671203e-18
+  ],
+  "validation_before_mm": 0.05928717796608493,
+  "validation_after_mm": 8.582837610019503e-10,
+  "converged": true,
+  "status": "`gtol` termination condition is satisfied."
+}

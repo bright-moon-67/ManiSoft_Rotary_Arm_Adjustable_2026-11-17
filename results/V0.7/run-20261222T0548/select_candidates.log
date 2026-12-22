@@ -1,0 +1,56 @@
+{
+  "selected": [
+    [
+      "main_env_steps",
+      "actor_critic",
+      "actor_critic_seed0",
+      0.0,
+      14.570841707558227,
+      "results/V0.7/run-20261222T0548/main_env_steps/env_steps/actor_critic_seed0/train/best_policy.pt"
+    ],
+    [
+      "main_env_steps",
+      "bptt",
+      "bptt_seed2",
+      0.0,
+      13.186973961295744,
+      "results/V0.7/run-20261222T0548/main_env_steps/env_steps/bptt_seed2/train/best_policy.pt"
+    ],
+    [
+      "main_env_steps",
+      "ppo",
+      "ppo_seed0",
+      0.0,
+      12.904988105954281,
+      "results/V0.7/run-20261222T0548/main_env_steps/env_steps/ppo_seed0/train/best_policy.pt"
+    ],
+    [
+      "main_wall_seconds",
+      "actor_critic",
+      "actor_critic_seed2",
+      0.0,
+      14.807424233180532,
+      "results/V0.7/run-20261222T0548/main_wall_seconds/wall_seconds/actor_critic_seed2/train/best_policy.pt"
+    ],
+    [
+      "main_wall_seconds",
+      "bptt",
+      "bptt_seed2",
+      0.0,
+      13.186973961295744,
+      "results/V0.7/run-20261222T0548/main_wall_seconds/wall_seconds/bptt_seed2/train/best_policy.pt"
+    ],
+    [
+      "main_wall_seconds",
+      "ppo",
+      "ppo_seed2",
+      0.0,
+      12.538446582307628,
+      "results/V0.7/run-20261222T0548/main_wall_seconds/wall_seconds/ppo_seed2/train/best_policy.pt"
+    ]
+  ],
+  "overall": [
+    "ppo_seed2",
+    "results/V0.7/run-20261222T0548/main_wall_seconds/wall_seconds/ppo_seed2/train/best_policy.pt"
+  ]
+}

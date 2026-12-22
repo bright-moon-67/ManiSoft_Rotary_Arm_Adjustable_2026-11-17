@@ -1,0 +1,61 @@
+{
+  "options": {
+    "policy": "results/V0.7/run-20261222T0548/task_training/tracking_circle_ppo_seed0/train/policy.pt",
+    "task": "tracking",
+    "metric": "tracking",
+    "dataset": null,
+    "split": "test",
+    "limit": null,
+    "envs": 1,
+    "horizon": 25,
+    "tracking_path": "circle",
+    "speed_m_s": 0.06,
+    "path_length_m": 0.03,
+    "initial_deformation": 0.0,
+    "switch_step": null,
+    "velocity_source": "true",
+    "activation_source": "sim",
+    "sections": 3,
+    "chunk": 25,
+    "device": "cuda",
+    "dtype": "float64",
+    "ranges": null,
+    "seed": 0,
+    "output": "results/V0.7/run-20261222T0548/task_results/tracking/trained_ppo_circle"
+  },
+  "ranges": {},
+  "randomization_sequence": [
+    "state_bias",
+    "state_drift",
+    "state_noise"
+  ],
+  "metrics": {
+    "horizon": 25,
+    "rmse_mm": 11.179445320035594,
+    "p95_error_mm": 16.174639500692024,
+    "max_error_mm": 18.557118975256646,
+    "final_error_mm": {
+      "count": 1,
+      "mean": 13.898787920067708,
+      "median": 13.898787920067708,
+      "p95": 13.898787920067708,
+      "max": 13.898787920067708,
+      "min": 13.898787920067708
+    },
+    "phase_lag_steps": {
+      "count": 1,
+      "mean": 5.0,
+      "median": 5.0,
+      "p95": 5.0,
+      "max": 5.0,
+      "min": 5.0
+    },
+    "phase_lag_ms_mean": 100.0,
+    "action_variation_rms": 0.0025728663212528048,
+    "saturation_ratio": 0.0,
+    "task": "tracking",
+    "metric_type": "tracking",
+    "split": "test",
+    "batch": 1
+  }
+}

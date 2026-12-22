@@ -1,0 +1,28 @@
+{
+  "path": "csv",
+  "optimizer": "adam",
+  "iterations": 3,
+  "steps": 8,
+  "control_dt_s": 0.02,
+  "max_delta": 0.25,
+  "peak_rate_per_s": 7.8777772509846296,
+  "baseline": {
+    "final_mm": 20.922109456824533,
+    "rmse_mm": 13.711275834667774,
+    "max_mm": 20.922109456824533,
+    "final_angle_to_neutral_deg": 0.0
+  },
+  "optimized": {
+    "final_mm": 7.10926240871733,
+    "rmse_mm": 4.516092772599194,
+    "max_mm": 7.10926240871733,
+    "final_angle_to_neutral_deg": 0.0005296741791648322
+  },
+  "replay_rmse_mm": 1.6500154685045538e-09,
+  "loss_evaluations": [
+    187.99908501436732,
+    61.20110723938411,
+    20.440932591857212,
+    29.756830197016395
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "PyTorch",
+  "active": [
+    "damping"
+  ],
+  "nominal": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 7.0,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "truth": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 8.4,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "fitted": {
+    "youngs_modulus_pa": 2000000.0,
+    "chamber_time_constant_s": 0.1,
+    "damping": 8.39999999957968,
+    "max_length_ratio": 1.5,
+    "section_bending_scales": [
+      1.0,
+      0.025,
+      0.025
+    ]
+  },
+  "relative_error": {
+    "damping": 5.003797376446073e-11
+  },
+  "singular_values": [
+    1.9519274564388225
+  ],
+  "unreliable": [],
+  "training_sse_mm2": [
+    0.2199461339835837,
+    0.024322274160131243,
+    0.0009784681035736322,
+    3.4498704808077915e-06,
+    5.440955316345954e-11,
+    1.3756891288922516e-20
+  ],
+  "validation_before_mm": 0.1777493275116819,
+  "validation_after_mm": 4.670617290583338e-11,
+  "converged": true,
+  "status": "`gtol` termination condition is satisfied."
+}

@@ -1,0 +1,473 @@
+{
+  "device": "cuda",
+  "batch": 1,
+  "dtype": "float32",
+  "mode": "infer",
+  "chunk": null,
+  "sections": 3,
+  "horizon": 1,
+  "cycles": 1,
+  "warmup": 1,
+  "threads": 1,
+  "seed": 0,
+  "python": "3.12.13",
+  "torch": "2.12.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "notes": [],
+  "torch_profiler": {
+    "kernels": [
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>)",
+        "count": 5001,
+        "total_us": 5131.368999999622,
+        "kind": "kernel",
+        "per_cycle_us": 5131.368999999622,
+        "avg_us": 1.026068586282668
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "count": 3253,
+        "total_us": 4103.759999998136,
+        "kind": "kernel",
+        "per_cycle_us": 4103.759999998136,
+        "avg_us": 1.2615308945582957
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+        "count": 3512,
+        "total_us": 3661.9979999984553,
+        "kind": "kernel",
+        "per_cycle_us": 3661.9979999984553,
+        "avg_us": 1.0427101366738198
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+        "count": 3001,
+        "total_us": 3117.8070000015455,
+        "kind": "kernel",
+        "per_cycle_us": 3117.8070000015455,
+        "avg_us": 1.0389226924363697
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<float>, std::array<char*, 1ul> >(int, at::native::FillFunctor<float>, std::array<char*, 1ul>)",
+        "count": 3250,
+        "total_us": 2948.352000001836,
+        "kind": "kernel",
+        "per_cycle_us": 2948.352000001836,
+        "avg_us": 0.9071852307697957
+      },
+      {
+        "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4>)",
+        "count": 1250,
+        "total_us": 2648.2410000002947,
+        "kind": "kernel",
+        "per_cycle_us": 2648.2410000002947,
+        "avg_us": 2.118592800000236
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 3, 64, 64>(at::native::(anonymous namespace)::OpaqueType<4u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 64, 64>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "count": 1001,
+        "total_us": 2593.764000000848,
+        "kind": "kernel",
+        "per_cycle_us": 2593.764000000848,
+        "avg_us": 2.5911728271736743
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::pow_tensor_scalar_kernel_impl<float, float>(at::TensorIteratorBase&, float)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::(anonymous namespace)::pow_tensor_scalar_kernel_impl<float, float>(at::TensorIteratorBase&, float)::{lambda(float)#1}, std::array<char*, 2ul>)",
+        "count": 2500,
+        "total_us": 2539.822999996715,
+        "kind": "kernel",
+        "per_cycle_us": 2539.822999996715,
+        "avg_us": 1.0159291999986861
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+        "count": 1751,
+        "total_us": 2337.7460000012525,
+        "kind": "kernel",
+        "per_cycle_us": 2337.7460000012525,
+        "avg_us": 1.3350919474593104
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+        "count": 1500,
+        "total_us": 1909.150000000067,
+        "kind": "kernel",
+        "per_cycle_us": 1909.150000000067,
+        "avg_us": 1.2727666666667112
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "count": 1500,
+        "total_us": 1845.6479999989424,
+        "kind": "kernel",
+        "per_cycle_us": 1845.6479999989424,
+        "avg_us": 1.230431999999295
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> >, std::array<char*, 3ul>)",
+        "count": 1501,
+        "total_us": 1772.5970000006523,
+        "kind": "kernel",
+        "per_cycle_us": 1772.5970000006523,
+        "avg_us": 1.1809440373088955
+      },
+      {
+        "name": "void gemmSN_NN_kernel<float, 256, 4, 2, 8, 3, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float> >(cublasGemmSmallNParams<cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)",
+        "count": 1000,
+        "total_us": 1576.337000000628,
+        "kind": "kernel",
+        "per_cycle_us": 1576.337000000628,
+        "avg_us": 1.576337000000628
+      },
+      {
+        "name": "Memcpy DtoD (Device -> Device)",
+        "count": 1512,
+        "total_us": 1481.692000001436,
+        "kind": "memcpy_memset",
+        "per_cycle_us": 1481.692000001436,
+        "avg_us": 0.9799550264559762
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::where_kernel_impl(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool, float, float)#1}, std::array<char*, 4ul> >(int, at::native::(anonymous namespace)::where_kernel_impl(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool, float, float)#1}, std::array<char*, 4ul>)",
+        "count": 1250,
+        "total_us": 1454.8419999993457,
+        "kind": "kernel",
+        "per_cycle_us": 1454.8419999993457,
+        "avg_us": 1.1638735999994765
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::sin_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::sin_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)",
+        "count": 1000,
+        "total_us": 1365.4600000003602,
+        "kind": "kernel",
+        "per_cycle_us": 1365.4600000003602,
+        "avg_us": 1.3654600000003603
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, 4, TrivialOffsetCalculator<2, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, TrivialOffsetCalculator<2, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "count": 1250,
+        "total_us": 1224.5039999993514,
+        "kind": "kernel",
+        "per_cycle_us": 1224.5039999993514,
+        "avg_us": 0.9796031999994812
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 3, 128, 1, 16>(at::native::(anonymous namespace)::OpaqueType<4u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "count": 751,
+        "total_us": 1186.3669999999902,
+        "kind": "kernel",
+        "per_cycle_us": 1186.3669999999902,
+        "avg_us": 1.579716378162437
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::compare_scalar_kernel<float>(at::TensorIteratorBase&, at::native::(anonymous namespace)::OpType, float)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::compare_scalar_kernel<float>(at::TensorIteratorBase&, at::native::(anonymous namespace)::OpType, float)::{lambda(float)#1}, std::array<char*, 2ul>)",
+        "count": 1010,
+        "total_us": 1120.8930000000514,
+        "kind": "kernel",
+        "per_cycle_us": 1120.8930000000514,
+        "avg_us": 1.1097950495050013
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnOther_add<float>, std::array<char*, 2ul> >(int, at::native::CUDAFunctorOnOther_add<float>, std::array<char*, 2ul>)",
+        "count": 1000,
+        "total_us": 1025.5120000003053,
+        "kind": "kernel",
+        "per_cycle_us": 1025.5120000003053,
+        "avg_us": 1.0255120000003053
+      }
+    ],
+    "top_kernels_total_us": 30992.009999998772,
+    "device_event_total_us": 56558.45200000138,
+    "kernel_rows": 50
+  },
+  "timeline": {
+    "total_events": 239521,
+    "cpu_events": 192665,
+    "cuda_events": 46856,
+    "kernels_per_cycle": 45334.0,
+    "memcpy_memset_device_events_per_cycle": 1522.0,
+    "synchronize_calls_per_cycle": 12.0,
+    "launch_api_calls_per_cycle": 46856.0,
+    "annotation_cpu_elapsed_us_per_cycle": {
+      "control_cycle": 749111.218,
+      "physics_substeps": 749008.6560000001,
+      "actuator": 62493.60400000034,
+      "drift": 162826.943,
+      "internal_force_torque": 295230.6339999991,
+      "integration_boundary": 219580.3169999996
+    },
+    "annotation_device_span_us_per_cycle": {
+      "actuator": 55888.24999999945,
+      "drift": 154315.58499999926,
+      "internal_force_torque": 284096.1810000002,
+      "integration_boundary": 212636.56499999983,
+      "control_cycle": 1.0559999999823049
+    },
+    "annotation_calls_per_cycle": {
+      "control_cycle": 1.0,
+      "physics_substeps": 1.0,
+      "actuator": 250.0,
+      "drift": 250.0,
+      "internal_force_torque": 250.0,
+      "integration_boundary": 250.0
+    },
+    "gpu_span_us": 751852.5660000001,
+    "gpu_busy_us": 56558.45200000138,
+    "gpu_idle_us": 695294.1139999987,
+    "gpu_idle_fraction": 0.9247745441624237,
+    "gpu_busy_fraction": 0.07522545583757624,
+    "gpu_gap_count_over_10us": 33771,
+    "gpu_gap_p95_us": 30.239999999990687,
+    "gpu_gap_max_us": 2923.7269999999553,
+    "cpu_submission_gap_mean_us": 11.821947156119696,
+    "cpu_submission_gap_p95_us": 27.086000000010245,
+    "cpu_submission_gap_max_us": 2917.5209999999497,
+    "cpu_submission_gap_count_over_50us": 318
+  },
+  "annotations_enabled": true,
+  "cprofile_top": [
+    {
+      "function": "exp_map",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rotations.py",
+      "line": 5,
+      "calls": 500,
+      "self_s": 0.09970123600000001,
+      "cumulative_s": 0.18849590000000002
+    },
+    {
+      "function": "loads",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py",
+      "line": 16,
+      "calls": 250,
+      "self_s": 0.054716114,
+      "cumulative_s": 0.20320479000000002
+    },
+    {
+      "function": "log_map",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rotations.py",
+      "line": 21,
+      "calls": 250,
+      "self_s": 0.038113078,
+      "cumulative_s": 0.062042333000000005
+    },
+    {
+      "function": "_integrate",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py",
+      "line": 156,
+      "calls": 1,
+      "self_s": 0.031622206,
+      "cumulative_s": 0.5151109220000001
+    },
+    {
+      "function": "_drift",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py",
+      "line": 149,
+      "calls": 500,
+      "self_s": 0.029795999000000004,
+      "cumulative_s": 0.230185768
+    },
+    {
+      "function": "<built-in method torch._C._nn.pad>",
+      "file": "~",
+      "line": 0,
+      "calls": 1500,
+      "self_s": 0.026192059,
+      "cumulative_s": 0.026192059
+    },
+    {
+      "function": "update",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/actuator.py",
+      "line": 13,
+      "calls": 250,
+      "self_s": 0.024700494,
+      "cumulative_s": 0.036799479
+    },
+    {
+      "function": "elastic_torques",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py",
+      "line": 36,
+      "calls": 250,
+      "self_s": 0.024242336000000003,
+      "cumulative_s": 0.053521721
+    },
+    {
+      "function": "<method 'square' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 2500,
+      "self_s": 0.022342115000000003,
+      "cumulative_s": 0.022342115000000003
+    },
+    {
+      "function": "<built-in method torch.cat>",
+      "file": "~",
+      "line": 0,
+      "calls": 1752,
+      "self_s": 0.017270817,
+      "cumulative_s": 0.017270817
+    },
+    {
+      "function": "<method 'sum' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1250,
+      "self_s": 0.014209481000000001,
+      "cumulative_s": 0.014209481000000001
+    },
+    {
+      "function": "<built-in method torch.where>",
+      "file": "~",
+      "line": 0,
+      "calls": 1250,
+      "self_s": 0.014135710000000001,
+      "cumulative_s": 0.014135710000000001
+    },
+    {
+      "function": "<built-in method torch.zeros_like>",
+      "file": "~",
+      "line": 0,
+      "calls": 1250,
+      "self_s": 0.013199311,
+      "cumulative_s": 0.013199311
+    },
+    {
+      "function": "<built-in method torch.stack>",
+      "file": "~",
+      "line": 0,
+      "calls": 1006,
+      "self_s": 0.013198942,
+      "cumulative_s": 0.013198942
+    },
+    {
+      "function": "<built-in method torch.eye>",
+      "file": "~",
+      "line": 0,
+      "calls": 500,
+      "self_s": 0.01019948,
+      "cumulative_s": 0.01019948
+    },
+    {
+      "function": "<built-in method torch.rsub>",
+      "file": "~",
+      "line": 0,
+      "calls": 1000,
+      "self_s": 0.010139646,
+      "cumulative_s": 0.010139646
+    },
+    {
+      "function": "scalar",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/simulator.py",
+      "line": 102,
+      "calls": 6,
+      "self_s": 0.009183247,
+      "cumulative_s": 0.010120664000000001
+    },
+    {
+      "function": "matvec",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py",
+      "line": 12,
+      "calls": 500,
+      "self_s": 0.00872826,
+      "cumulative_s": 0.010031641
+    },
+    {
+      "function": "<method 'sin' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1000,
+      "self_s": 0.008035461,
+      "cumulative_s": 0.008035461
+    },
+    {
+      "function": "<built-in method torch.cross>",
+      "file": "~",
+      "line": 0,
+      "calls": 750,
+      "self_s": 0.007877939,
+      "cumulative_s": 0.007877939
+    },
+    {
+      "function": "<method 'clamp_min' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 750,
+      "self_s": 0.00716135,
+      "cumulative_s": 0.00716135
+    },
+    {
+      "function": "<method 'sqrt' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 750,
+      "self_s": 0.006314944,
+      "cumulative_s": 0.006314944
+    },
+    {
+      "function": "<method 'pow' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 500,
+      "self_s": 0.005111864000000001,
+      "cumulative_s": 0.005111864000000001
+    },
+    {
+      "function": "difference",
+      "file": "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/diffmanisoft/physics/rod.py",
+      "line": 8,
+      "calls": 500,
+      "self_s": 0.005062797,
+      "cumulative_s": 0.025829735000000003
+    },
+    {
+      "function": "<method 'repeat_interleave' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 251,
+      "self_s": 0.004090848,
+      "cumulative_s": 0.004090848
+    },
+    {
+      "function": "<built-in method torch._C._linalg.linalg_vector_norm>",
+      "file": "~",
+      "line": 0,
+      "calls": 250,
+      "self_s": 0.003431309,
+      "cumulative_s": 0.003431309
+    },
+    {
+      "function": "<built-in method torch.atan2>",
+      "file": "~",
+      "line": 0,
+      "calls": 250,
+      "self_s": 0.002395794,
+      "cumulative_s": 0.002395794
+    },
+    {
+      "function": "pad",
+      "file": "/opt/conda/lib/python3.12/site-packages/torch/nn/functional.py",
+      "line": 5374,
+      "calls": 1500,
+      "self_s": 0.002346117,
+      "cumulative_s": 0.029775603
+    },
+    {
+      "function": "<method 'expand' of 'torch._C.TensorBase' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1007,
+      "self_s": 0.0020157160000000003,
+      "cumulative_s": 0.0020157160000000003
+    },
+    {
+      "function": "wrapped",
+      "file": "/opt/conda/lib/python3.12/site-packages/torch/_tensor.py",
+      "line": 40,
+      "calls": 1004,
+      "self_s": 0.001473261,
+      "cumulative_s": 0.012645978
+    }
+  ],
+  "cprofile_total_self_s_per_cycle": 0.5268631730000001
+}

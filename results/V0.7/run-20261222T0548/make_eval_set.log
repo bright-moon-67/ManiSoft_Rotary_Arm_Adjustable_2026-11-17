@@ -1,0 +1,27 @@
+reachability 1/15 mean_mm=11.706 reachable=0/647
+reachability 2/15 mean_mm=8.393 reachable=4/647
+reachability 3/15 mean_mm=5.652 reachable=24/647
+reachability 4/15 mean_mm=4.214 reachable=45/647
+reachability 5/15 mean_mm=3.356 reachable=62/647
+reachability 6/15 mean_mm=2.860 reachable=85/647
+reachability 7/15 mean_mm=2.729 reachable=103/647
+reachability 8/15 mean_mm=2.645 reachable=142/647
+reachability 9/15 mean_mm=2.594 reachable=175/647
+reachability 10/15 mean_mm=2.472 reachable=221/647
+reachability 11/15 mean_mm=2.308 reachable=267/647
+{
+  "splits": {
+    "train": 137,
+    "val": 30,
+    "test": 100
+  },
+  "test_coverage": {
+    "radial_mm_min": 0.0,
+    "radial_mm_max": 13.013183025059913,
+    "radial_mm_mean": 7.794861145373193,
+    "positive_x": 24,
+    "negative_x": 76,
+    "positive_y": 70,
+    "negative_y": 30
+  }
+}

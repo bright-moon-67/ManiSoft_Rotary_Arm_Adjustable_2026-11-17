@@ -1,0 +1,20 @@
+/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/.venv-torch/bin/python examples/train_policy.py --algorithm ppo --task reach --sections 3 --envs 1024 --horizon 5 --updates 100000 --chunk 25 --device cuda --dtype float64 --seed 2 --train-dataset results/V0.7/eval_sets/targets.npz --val-dataset results/V0.7/eval_sets/targets.npz --val-split val --best-output --eval-every 4 --velocity-source true --activation-source sim --initial-deformation 0.0 --output results/V0.7/run-20261222T0548/main_wall_seconds/wall_seconds/ppo_seed2/train --val-horizon 15 --wall-seconds 60.0
+{'update': 1, 'reward': -2.3618243765466462, 'gradient_norm': 3.447116190020262, 'env_steps': 5120, 'wall_s': 2.3634585149993654}
+{'update': 2, 'reward': -2.3756453637040535, 'gradient_norm': 2.0006743446928503, 'env_steps': 10240, 'wall_s': 4.509330961009255}
+{'update': 3, 'reward': -2.3839239886657033, 'gradient_norm': 1.877251703552802, 'env_steps': 15360, 'wall_s': 6.649052560009295}
+{'update': 4, 'reward': -2.3602342073625917, 'gradient_norm': 1.489638587920856, 'env_steps': 20480, 'wall_s': 8.782249006006168, 'val': {'rmse_mm': 13.077371718387331, 'final_mm': 10.321507914729933, 'last10_max_mean_mm': 11.82798280671752, 'success_rate_1mm': 0.0}}
+{'update': 5, 'reward': -2.355385224023726, 'gradient_norm': 1.2632807789035547, 'env_steps': 25600, 'wall_s': 16.584359020998818}
+{'update': 6, 'reward': -2.3499726035600315, 'gradient_norm': 0.9475018669168734, 'env_steps': 30720, 'wall_s': 18.71618752500217}
+{'update': 7, 'reward': -2.3282329000904367, 'gradient_norm': 1.448164641727736, 'env_steps': 35840, 'wall_s': 20.85601493800641}
+{'update': 8, 'reward': -2.312698199379315, 'gradient_norm': 1.121192653469146, 'env_steps': 40960, 'wall_s': 22.99425660200359, 'val': {'rmse_mm': 12.931680564765534, 'final_mm': 10.060697604251372, 'last10_max_mean_mm': 11.574600967002556, 'success_rate_1mm': 0.0}}
+{'update': 9, 'reward': -2.283410501855725, 'gradient_norm': 1.4830346082902897, 'env_steps': 46080, 'wall_s': 30.754000055007054}
+{'update': 10, 'reward': -2.290975536972934, 'gradient_norm': 1.1967774508752393, 'env_steps': 51200, 'wall_s': 32.891216249001445}
+{'update': 11, 'reward': -2.260726888725343, 'gradient_norm': 1.5093070136033433, 'env_steps': 56320, 'wall_s': 35.02050773400697}
+{'update': 12, 'reward': -2.2758366872853912, 'gradient_norm': 0.8374633323722869, 'env_steps': 61440, 'wall_s': 37.162919905007584, 'val': {'rmse_mm': 12.725062856797054, 'final_mm': 9.805683144330583, 'last10_max_mean_mm': 11.296991673761466, 'success_rate_1mm': 0.0}}
+{'update': 13, 'reward': -2.237484612248584, 'gradient_norm': 1.587823570914362, 'env_steps': 66560, 'wall_s': 44.964708697996684}
+{'update': 14, 'reward': -2.2277399989198194, 'gradient_norm': 1.2951314151514188, 'env_steps': 71680, 'wall_s': 47.0893126650044}
+{'update': 15, 'reward': -2.2110549253208736, 'gradient_norm': 1.486636095087823, 'env_steps': 76800, 'wall_s': 49.232928122000885}
+{'update': 16, 'reward': -2.2008597839447033, 'gradient_norm': 0.7287106712945428, 'env_steps': 81920, 'wall_s': 51.376677074003965, 'val': {'rmse_mm': 12.538446582307628, 'final_mm': 9.62521032790526, 'last10_max_mean_mm': 11.033817993952342, 'success_rate_1mm': 0.0}}
+{'update': 17, 'reward': -2.1645176018658825, 'gradient_norm': 1.4814321947390285, 'env_steps': 87040, 'wall_s': 59.17273260500224}
+{'update': 18, 'reward': -2.162073541525583, 'gradient_norm': 1.2045140610597216, 'env_steps': 92160, 'wall_s': 61.301013680000324}
+{'rmse_mm': 12.89899381174607, 'final_mm': 9.632664164288213, 'max_mm': 16.41924662483433} {'rmse_mm': 12.31894377483606, 'final_mm': 9.124827623091916, 'max_mm': 15.877658092410918}

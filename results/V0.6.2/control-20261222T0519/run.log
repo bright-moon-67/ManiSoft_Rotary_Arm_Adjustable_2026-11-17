@@ -1,0 +1,6 @@
+bptt cpu done
+bptt cuda done
+ppo cpu done
+ppo cuda done
+actor_critic cpu done
+actor_critic cuda done
