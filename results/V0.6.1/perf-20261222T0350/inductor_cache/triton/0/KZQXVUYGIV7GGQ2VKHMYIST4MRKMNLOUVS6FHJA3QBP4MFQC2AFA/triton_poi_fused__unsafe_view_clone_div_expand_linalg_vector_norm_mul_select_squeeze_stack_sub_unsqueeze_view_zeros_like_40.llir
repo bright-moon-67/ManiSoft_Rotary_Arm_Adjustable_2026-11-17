@@ -1,0 +1,231 @@
+; ModuleID = 'LLVMDialectModule'
+source_filename = "LLVMDialectModule"
+target datalayout = "e-p3:32:32-p4:32:32-p5:32:32-p6:32:32-p7:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64"
+
+; Function Attrs: nounwind
+define ptx_kernel void @triton_poi_fused__unsafe_view_clone_div_expand_linalg_vector_norm_mul_select_squeeze_stack_sub_unsqueeze_view_zeros_like_40(ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(1) %3, ptr addrspace(1) %4, ptr addrspace(1) %5, ptr addrspace(1) %6, i32 %7, ptr addrspace(1) readnone captures(none) %8, ptr addrspace(1) readnone captures(none) %9) local_unnamed_addr #0 !dbg !5 {
+  %11 = tail call i32 @llvm.nvvm.read.ptx.sreg.ctaid.x(), !dbg !13
+  %12 = shl i32 %11, 8, !dbg !14
+  %13 = tail call i32 @llvm.nvvm.read.ptx.sreg.tid.x(), !dbg !15
+  %14 = shl nuw nsw i32 %13, 1, !dbg !15
+  %15 = and i32 %14, 254, !dbg !15
+  %16 = or disjoint i32 %15, %12, !dbg !16
+  %17 = or disjoint i32 %16, 1, !dbg !16
+  %18 = icmp slt i32 %16, 46080, !dbg !17
+  %19 = sdiv i32 %16, 3, !dbg !18
+  %20 = sdiv i32 %17, 3, !dbg !18
+  %21 = mul i32 %19, 3, !dbg !19
+  %.decomposed = sub i32 %16, %21, !dbg !19
+  %22 = mul i32 %20, 3, !dbg !19
+  %.decomposed4 = sub i32 %17, %22, !dbg !19
+  %23 = srem i32 %19, 15, !dbg !20
+  %24 = srem i32 %20, 15, !dbg !20
+  %25 = sdiv i32 %16, 45, !dbg !21
+  %26 = sdiv i32 %17, 45, !dbg !21
+  %27 = mul nsw i32 %19, 3, !dbg !22
+  %28 = mul nsw i32 %20, 3, !dbg !22
+  %29 = sext i32 %27 to i64, !dbg !23
+  %30 = getelementptr double, ptr addrspace(1) %0, i64 %29, !dbg !23
+  %31 = sext i32 %28 to i64, !dbg !23
+  %32 = getelementptr double, ptr addrspace(1) %0, i64 %31, !dbg !23
+  %33 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !24
+  %34 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %30, i64 %33, i1 %18) #3, !dbg !24
+  %35 = bitcast i64 %34 to double, !dbg !24
+  %36 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !24
+  %37 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %32, i64 %36, i1 %18) #3, !dbg !24
+  %38 = bitcast i64 %37 to double, !dbg !24
+  %39 = getelementptr i8, ptr addrspace(1) %30, i64 8, !dbg !25
+  %40 = getelementptr i8, ptr addrspace(1) %32, i64 8, !dbg !25
+  %41 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !26
+  %42 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %39, i64 %41, i1 %18) #3, !dbg !26
+  %43 = bitcast i64 %42 to double, !dbg !26
+  %44 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !26
+  %45 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %40, i64 %44, i1 %18) #3, !dbg !26
+  %46 = bitcast i64 %45 to double, !dbg !26
+  %47 = add i32 %27, 2, !dbg !27
+  %48 = add i32 %28, 2, !dbg !27
+  %49 = sext i32 %47 to i64, !dbg !28
+  %50 = getelementptr double, ptr addrspace(1) %0, i64 %49, !dbg !28
+  %51 = sext i32 %48 to i64, !dbg !28
+  %52 = getelementptr double, ptr addrspace(1) %0, i64 %51, !dbg !28
+  %53 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !29
+  %54 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %50, i64 %53, i1 %18) #3, !dbg !29
+  %55 = bitcast i64 %54 to double, !dbg !29
+  %56 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !29
+  %57 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %52, i64 %56, i1 %18) #3, !dbg !29
+  %58 = bitcast i64 %57 to double, !dbg !29
+  %59 = sext i32 %16 to i64, !dbg !30
+  %60 = getelementptr double, ptr addrspace(1) %1, i64 %59, !dbg !30
+  %61 = tail call { i64, i64 } asm sideeffect "mov.u64 $0, 0x0;\0A\09mov.u64 $1, 0x0;\0A\09@$3 ld.global.v2.b64 { $0, $1 }, [ $2 + 0 ];", "=l,=l,l,b"(ptr addrspace(1) %60, i1 %18) #3, !dbg !31
+  %62 = extractvalue { i64, i64 } %61, 0, !dbg !31
+  %63 = extractvalue { i64, i64 } %61, 1, !dbg !31
+  %64 = bitcast i64 %62 to double, !dbg !31
+  %65 = bitcast i64 %63 to double, !dbg !31
+  %66 = sext i32 %.decomposed to i64, !dbg !32
+  %67 = getelementptr double, ptr addrspace(1) %2, i64 %66, !dbg !32
+  %68 = sext i32 %.decomposed4 to i64, !dbg !32
+  %69 = getelementptr double, ptr addrspace(1) %2, i64 %68, !dbg !32
+  %70 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !33
+  %71 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %67, i64 %70, i1 %18) #3, !dbg !33
+  %72 = bitcast i64 %71 to double, !dbg !33
+  %73 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !33
+  %74 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %69, i64 %73, i1 %18) #3, !dbg !33
+  %75 = bitcast i64 %74 to double, !dbg !33
+  %76 = mul nsw i32 %25, 3, !dbg !34
+  %77 = mul nsw i32 %26, 3, !dbg !34
+  %78 = add nsw i32 %76, %.decomposed, !dbg !35
+  %79 = add nsw i32 %77, %.decomposed4, !dbg !35
+  %80 = sext i32 %78 to i64, !dbg !36
+  %81 = getelementptr double, ptr addrspace(1) %4, i64 %80, !dbg !36
+  %82 = sext i32 %79 to i64, !dbg !36
+  %83 = getelementptr double, ptr addrspace(1) %4, i64 %82, !dbg !36
+  %84 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !37
+  %85 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %81, i64 %84, i1 %18) #3, !dbg !37
+  %86 = bitcast i64 %85 to double, !dbg !37
+  %87 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !37
+  %88 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09@$3 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $1 + 0 ], $2;", "=l,l,l,b"(ptr addrspace(1) %83, i64 %87, i1 %18) #3, !dbg !37
+  %89 = bitcast i64 %88 to double, !dbg !37
+  %90 = fmul double %35, %35, !dbg !38
+  %91 = fmul double %38, %38, !dbg !38
+  %92 = fmul double %43, %43, !dbg !39
+  %93 = fmul double %46, %46, !dbg !39
+  %94 = fadd double %90, %92, !dbg !40
+  %95 = fadd double %91, %93, !dbg !40
+  %96 = fmul double %55, %55, !dbg !41
+  %97 = fmul double %58, %58, !dbg !41
+  %98 = fadd double %94, %96, !dbg !42
+  %99 = fadd double %95, %97, !dbg !42
+  %100 = tail call double @llvm.nvvm.sqrt.rn.d(double %98), !dbg !43
+  %101 = tail call double @llvm.nvvm.sqrt.rn.d(double %99), !dbg !43
+  %102 = fmul double %100, 0x4049617640F980A6, !dbg !44
+  %103 = fmul double %101, 0x4049617640F980A6, !dbg !44
+  %104 = fmul double %102, %64, !dbg !45
+  %105 = fmul double %103, %65, !dbg !45
+  %106 = fsub double %104, %72, !dbg !46
+  %107 = fsub double %105, %75, !dbg !46
+  %108 = icmp sgt i32 %.decomposed, 1, !dbg !47
+  %109 = icmp sgt i32 %.decomposed4, 1, !dbg !47
+  %.lhs.trunc = trunc nsw i32 %23 to i8, !dbg !48
+  %110 = sdiv i8 %.lhs.trunc, 5, !dbg !48
+  %.lhs.trunc1 = trunc nsw i32 %24 to i8, !dbg !48
+  %111 = sdiv i8 %.lhs.trunc1, 5, !dbg !48
+  %narrow = mul nsw i8 %110, 3, !dbg !49
+  %112 = sext i8 %narrow to i32, !dbg !49
+  %narrow3 = mul nsw i8 %111, 3, !dbg !49
+  %113 = sext i8 %narrow3 to i32, !dbg !49
+  %114 = mul nsw i32 %25, 9, !dbg !50
+  %115 = mul nsw i32 %26, 9, !dbg !50
+  %116 = add nsw i32 %114, %112, !dbg !51
+  %117 = add nsw i32 %115, %113, !dbg !51
+  %118 = sext i32 %116 to i64, !dbg !52
+  %119 = getelementptr double, ptr addrspace(1) %3, i64 %118, !dbg !52
+  %120 = sext i32 %117 to i64, !dbg !52
+  %121 = getelementptr double, ptr addrspace(1) %3, i64 %120, !dbg !52
+  %122 = and i1 %18, %108, !dbg !53
+  %123 = and i1 %18, %109, !dbg !53
+  %124 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !54
+  %125 = tail call i64 asm sideeffect "mov.u64 $0, $1;\0A\09@$4 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $2 + 0 ], $3;", "=l,l,l,l,b"(i64 0, ptr addrspace(1) %119, i64 %124, i1 %122) #3, !dbg !54
+  %126 = bitcast i64 %125 to double, !dbg !54
+  %127 = tail call i64 asm sideeffect "mov.u64 $0, 0x0;\0A\09createpolicy.fractional.L2::evict_last.b64 $0, 1.0;", "=l"() #3, !dbg !54
+  %128 = tail call i64 asm sideeffect "mov.u64 $0, $1;\0A\09@$4 ld.global.L1::evict_last.L2::cache_hint.b64 { $0 }, [ $2 + 0 ], $3;", "=l,l,l,l,b"(i64 0, ptr addrspace(1) %121, i64 %127, i1 %123) #3, !dbg !54
+  %129 = bitcast i64 %128 to double, !dbg !54
+  %130 = icmp slt i32 %.decomposed, 2, !dbg !55
+  %131 = select i1 %130, double 0.000000e+00, double %126, !dbg !55
+  %132 = icmp slt i32 %.decomposed4, 2, !dbg !55
+  %133 = select i1 %132, double 0.000000e+00, double %129, !dbg !55
+  %134 = fsub double %106, %131, !dbg !56
+  %135 = fsub double %107, %133, !dbg !56
+  %136 = fmul double %134, %86, !dbg !57
+  %137 = fmul double %135, %89, !dbg !57
+  %138 = getelementptr double, ptr addrspace(1) %5, i64 %59, !dbg !58
+  %139 = bitcast double %134 to i64, !dbg !59
+  %140 = bitcast double %135 to i64, !dbg !59
+  tail call void asm sideeffect "@$3 st.global.v2.b64 [ $2 + 0 ], { $0, $1 };", "l,l,l,b"(i64 %139, i64 %140, ptr addrspace(1) %138, i1 %18) #3, !dbg !59
+  %141 = getelementptr double, ptr addrspace(1) %6, i64 %59, !dbg !60
+  %142 = bitcast double %136 to i64, !dbg !61
+  %143 = bitcast double %137 to i64, !dbg !61
+  tail call void asm sideeffect "@$3 st.global.v2.b64 [ $2 + 0 ], { $0, $1 };", "l,l,l,b"(i64 %142, i64 %143, ptr addrspace(1) %141, i1 %18) #3, !dbg !61
+  ret void, !dbg !62
+}
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare noundef range(i32 0, 2147483647) i32 @llvm.nvvm.read.ptx.sreg.ctaid.x() #1
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare noundef range(i32 0, 1024) i32 @llvm.nvvm.read.ptx.sreg.tid.x() #1
+
+; Function Attrs: mustprogress nocallback nocreateundeforpoison nofree nosync nounwind willreturn memory(none)
+declare double @llvm.nvvm.sqrt.rn.d(double) #2
+
+attributes #0 = { nounwind "nvvm.reqntid"="128" }
+attributes #1 = { mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none) }
+attributes #2 = { mustprogress nocallback nocreateundeforpoison nofree nosync nounwind willreturn memory(none) }
+attributes #3 = { nounwind }
+
+!llvm.dbg.cu = !{!0}
+!llvm.module.flags = !{!2, !3}
+!llvm.ident = !{!4}
+
+!0 = distinct !DICompileUnit(language: DW_LANG_C, file: !1, producer: "triton", isOptimized: true, runtimeVersion: 0, emissionKind: LineTablesOnly)
+!1 = !DIFile(filename: "c4txaw2gecjsvevtqdhvb6zyurb24qntrpzub5sntcl3xwg54nbx.py", directory: "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/results/V0.6.1/perf-20261222T0350/inductor_cache/4t")
+!2 = !{i32 2, !"Debug Info Version", i32 3}
+!3 = !{i32 4, !"nvvm-reflect-ftz", i32 1}
+!4 = !{!"clang version 3.8.0 (tags/RELEASE_380/final)"}
+!5 = distinct !DISubprogram(name: "triton_poi_fused__unsafe_view_clone_div_expand_linalg_vector_norm_mul_select_squeeze_stack_sub_unsqueeze_view_zeros_like_40", linkageName: "triton_poi_fused__unsafe_view_clone_div_expand_linalg_vector_norm_mul_select_squeeze_stack_sub_unsqueeze_view_zeros_like_40", scope: !1, file: !1, line: 18, type: !6, scopeLine: 18, spFlags: DISPFlagDefinition | DISPFlagOptimized, unit: !0)
+!6 = !DISubroutineType(cc: DW_CC_normal, types: !7)
+!7 = !{null, !8, !8, !8, !8, !8, !8, !8, !10, !11, !11}
+!8 = !DIDerivedType(tag: DW_TAG_pointer_type, name: "pointer", baseType: !9, size: 64, dwarfAddressSpace: 1)
+!9 = !DIBasicType(name: "double", size: 64, encoding: DW_ATE_float)
+!10 = !DIBasicType(name: "int", size: 32, encoding: DW_ATE_signed)
+!11 = !DIDerivedType(tag: DW_TAG_pointer_type, name: "pointer", baseType: !12, size: 64, dwarfAddressSpace: 1)
+!12 = !DIBasicType(name: "unknown_type", encoding: DW_ATE_signed)
+!13 = !DILocation(line: 20, column: 28, scope: !5)
+!14 = !DILocation(line: 20, column: 33, scope: !5)
+!15 = !DILocation(line: 21, column: 36, scope: !5)
+!16 = !DILocation(line: 21, column: 23, scope: !5)
+!17 = !DILocation(line: 22, column: 21, scope: !5)
+!18 = !DILocation(line: 23, column: 19, scope: !5)
+!19 = !DILocation(line: 25, column: 19, scope: !5)
+!20 = !DILocation(line: 26, column: 26, scope: !5)
+!21 = !DILocation(line: 27, column: 19, scope: !5)
+!22 = !DILocation(line: 28, column: 32, scope: !5)
+!23 = !DILocation(line: 28, column: 30, scope: !5)
+!24 = !DILocation(line: 28, column: 37, scope: !5)
+!25 = !DILocation(line: 29, column: 30, scope: !5)
+!26 = !DILocation(line: 29, column: 41, scope: !5)
+!27 = !DILocation(line: 30, column: 34, scope: !5)
+!28 = !DILocation(line: 30, column: 30, scope: !5)
+!29 = !DILocation(line: 30, column: 41, scope: !5)
+!30 = !DILocation(line: 31, column: 31, scope: !5)
+!31 = !DILocation(line: 31, column: 36, scope: !5)
+!32 = !DILocation(line: 32, column: 31, scope: !5)
+!33 = !DILocation(line: 32, column: 36, scope: !5)
+!34 = !DILocation(line: 33, column: 38, scope: !5)
+!35 = !DILocation(line: 33, column: 36, scope: !5)
+!36 = !DILocation(line: 33, column: 31, scope: !5)
+!37 = !DILocation(line: 33, column: 43, scope: !5)
+!38 = !DILocation(line: 34, column: 18, scope: !5)
+!39 = !DILocation(line: 35, column: 18, scope: !5)
+!40 = !DILocation(line: 36, column: 18, scope: !5)
+!41 = !DILocation(line: 37, column: 18, scope: !5)
+!42 = !DILocation(line: 38, column: 18, scope: !5)
+!43 = !DILocation(line: 39, column: 26, scope: !5)
+!44 = !DILocation(line: 41, column: 19, scope: !5)
+!45 = !DILocation(line: 42, column: 20, scope: !5)
+!46 = !DILocation(line: 43, column: 20, scope: !5)
+!47 = !DILocation(line: 59, column: 21, scope: !5)
+!48 = !DILocation(line: 62, column: 40, scope: !5)
+!49 = !DILocation(line: 62, column: 34, scope: !5)
+!50 = !DILocation(line: 62, column: 47, scope: !5)
+!51 = !DILocation(line: 62, column: 45, scope: !5)
+!52 = !DILocation(line: 62, column: 31, scope: !5)
+!53 = !DILocation(line: 62, column: 60, scope: !5)
+!54 = !DILocation(line: 62, column: 52, scope: !5)
+!55 = !DILocation(line: 64, column: 35, scope: !5)
+!56 = !DILocation(line: 65, column: 20, scope: !5)
+!57 = !DILocation(line: 66, column: 20, scope: !5)
+!58 = !DILocation(line: 67, column: 25, scope: !5)
+!59 = !DILocation(line: 67, column: 37, scope: !5)
+!60 = !DILocation(line: 68, column: 25, scope: !5)
+!61 = !DILocation(line: 68, column: 37, scope: !5)
+!62 = !DILocation(line: 68, column: 4, scope: !5)

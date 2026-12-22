@@ -1,0 +1,140 @@
+; ModuleID = 'LLVMDialectModule'
+source_filename = "LLVMDialectModule"
+target datalayout = "e-p3:32:32-p4:32:32-p5:32:32-p6:32:32-p7:32:32-i64:64-i128:128-i256:256-v16:16-v32:32-n16:32:64"
+
+; Function Attrs: nounwind
+define ptx_kernel void @triton_poi_fused_add_mul_sub_50(ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(1) %3, ptr addrspace(1) %4, ptr addrspace(1) %5, i32 %6, ptr addrspace(1) readnone captures(none) %7, ptr addrspace(1) readnone captures(none) %8) local_unnamed_addr #0 !dbg !4 {
+  %10 = tail call i32 @llvm.nvvm.read.ptx.sreg.ctaid.x(), !dbg !12
+  %11 = shl i32 %10, 4, !dbg !13
+  %12 = tail call i32 @llvm.nvvm.read.ptx.sreg.tid.x(), !dbg !14
+  %13 = and i32 %12, 15, !dbg !14
+  %14 = or disjoint i32 %11, %13, !dbg !15
+  %15 = icmp slt i32 %14, 12, !dbg !16
+  %16 = sext i32 %14 to i64, !dbg !17
+  %17 = getelementptr float, ptr addrspace(1) %1, i64 %16, !dbg !17
+  %18 = tail call i32 asm sideeffect "mov.u32 $0, 0x0;\0A\09@$2 ld.global.b32 { $0 }, [ $1 + 0 ];", "=r,l,b"(ptr addrspace(1) %17, i1 %15) #2, !dbg !18
+  %19 = bitcast i32 %18 to float, !dbg !18
+  %20 = getelementptr float, ptr addrspace(1) %2, i64 %16, !dbg !19
+  %21 = tail call i32 asm sideeffect "mov.u32 $0, 0x0;\0A\09@$2 ld.global.b32 { $0 }, [ $1 + 0 ];", "=r,l,b"(ptr addrspace(1) %20, i1 %15) #2, !dbg !20
+  %22 = bitcast i32 %21 to float, !dbg !20
+  %23 = tail call i32 asm sideeffect "mov.u32 $0, 0x0;\0A\09ld.global.b32 { $0 }, [ $1 + 0 ];", "=r,l"(ptr addrspace(1) %3) #2, !dbg !21
+  %24 = bitcast i32 %23 to float, !dbg !21
+  %25 = tail call i32 asm sideeffect "mov.u32 $0, 0x0;\0A\09ld.global.b32 { $0 }, [ $1 + 0 ];", "=r,l"(ptr addrspace(1) %4) #2, !dbg !22
+  %26 = bitcast i32 %25 to float, !dbg !22
+  %27 = fsub float %19, %22, !dbg !23
+  %28 = fmul float %27, %24, !dbg !24
+  %29 = fadd float %28, %22, !dbg !25
+  %30 = fsub float %19, %29, !dbg !26
+  %31 = fmul float %30, %24, !dbg !27
+  %32 = fadd float %29, %31, !dbg !28
+  %33 = fsub float %19, %32, !dbg !29
+  %34 = fmul float %33, %24, !dbg !30
+  %35 = fadd float %32, %34, !dbg !31
+  %36 = fsub float %19, %35, !dbg !32
+  %37 = fmul float %36, %24, !dbg !33
+  %38 = fadd float %35, %37, !dbg !34
+  %39 = fsub float %19, %38, !dbg !35
+  %40 = fmul float %39, %24, !dbg !36
+  %41 = fadd float %38, %40, !dbg !37
+  %42 = fsub float %19, %41, !dbg !38
+  %43 = fmul float %42, %24, !dbg !39
+  %44 = fadd float %41, %43, !dbg !40
+  %45 = fsub float %19, %44, !dbg !41
+  %46 = fmul float %45, %24, !dbg !42
+  %47 = fadd float %44, %46, !dbg !43
+  %48 = fsub float %19, %47, !dbg !44
+  %49 = fmul float %48, %24, !dbg !45
+  %50 = fadd float %47, %49, !dbg !46
+  %51 = fsub float %19, %50, !dbg !47
+  %52 = fmul float %51, %24, !dbg !48
+  %53 = fadd float %50, %52, !dbg !49
+  %54 = fsub float %19, %53, !dbg !50
+  %55 = fmul float %54, %24, !dbg !51
+  %56 = fadd float %53, %55, !dbg !52
+  %57 = fadd float %26, -1.000000e+00, !dbg !53
+  %58 = fmul float %57, %56, !dbg !54
+  %59 = getelementptr float, ptr addrspace(1) %0, i64 %16, !dbg !55
+  %60 = and i32 %12, 16, !dbg !56
+  %61 = icmp eq i32 %60, 0, !dbg !56
+  %62 = bitcast float %56 to i32, !dbg !56
+  %63 = and i1 %61, %15, !dbg !56
+  tail call void asm sideeffect "@$2 st.global.b32 [ $1 + 0 ], { $0 };", "r,l,b"(i32 %62, ptr addrspace(1) %59, i1 %63) #2, !dbg !56
+  %64 = getelementptr float, ptr addrspace(1) %5, i64 %16, !dbg !57
+  %65 = bitcast float %58 to i32, !dbg !58
+  tail call void asm sideeffect "@$2 st.global.b32 [ $1 + 0 ], { $0 };", "r,l,b"(i32 %65, ptr addrspace(1) %64, i1 %63) #2, !dbg !58
+  ret void, !dbg !59
+}
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare noundef range(i32 0, 2147483647) i32 @llvm.nvvm.read.ptx.sreg.ctaid.x() #1
+
+; Function Attrs: mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none)
+declare noundef range(i32 0, 1024) i32 @llvm.nvvm.read.ptx.sreg.tid.x() #1
+
+attributes #0 = { nounwind "nvvm.reqntid"="32" }
+attributes #1 = { mustprogress nocallback nofree nosync nounwind speculatable willreturn memory(none) }
+attributes #2 = { nounwind }
+
+!llvm.dbg.cu = !{!0}
+!llvm.module.flags = !{!2, !3}
+
+!0 = distinct !DICompileUnit(language: DW_LANG_C, file: !1, producer: "triton", isOptimized: true, runtimeVersion: 0, emissionKind: LineTablesOnly)
+!1 = !DIFile(filename: "cgetm4p5cp7gor55g332gapq76bol4lmlx65lylu6y2726zwsxa5.py", directory: "/root/rivermind-data/ManiSoft_Rotary_Arm_Adjustable_2026-11-17/results/V0.6.1/perf-20261222T0350/inductor_cache/ge")
+!2 = !{i32 2, !"Debug Info Version", i32 3}
+!3 = !{i32 4, !"nvvm-reflect-ftz", i32 1}
+!4 = distinct !DISubprogram(name: "triton_poi_fused_add_mul_sub_50", linkageName: "triton_poi_fused_add_mul_sub_50", scope: !1, file: !1, line: 18, type: !5, scopeLine: 18, spFlags: DISPFlagDefinition | DISPFlagOptimized, unit: !0)
+!5 = !DISubroutineType(cc: DW_CC_normal, types: !6)
+!6 = !{null, !7, !7, !7, !7, !7, !7, !9, !10, !10}
+!7 = !DIDerivedType(tag: DW_TAG_pointer_type, name: "pointer", baseType: !8, size: 64, dwarfAddressSpace: 1)
+!8 = !DIBasicType(name: "float", size: 32, encoding: DW_ATE_float)
+!9 = !DIBasicType(name: "int", size: 32, encoding: DW_ATE_signed)
+!10 = !DIDerivedType(tag: DW_TAG_pointer_type, name: "pointer", baseType: !11, size: 64, dwarfAddressSpace: 1)
+!11 = !DIBasicType(name: "unknown_type", encoding: DW_ATE_signed)
+!12 = !DILocation(line: 20, column: 28, scope: !4)
+!13 = !DILocation(line: 20, column: 33, scope: !4)
+!14 = !DILocation(line: 21, column: 36, scope: !4)
+!15 = !DILocation(line: 21, column: 23, scope: !4)
+!16 = !DILocation(line: 22, column: 21, scope: !4)
+!17 = !DILocation(line: 24, column: 30, scope: !4)
+!18 = !DILocation(line: 24, column: 35, scope: !4)
+!19 = !DILocation(line: 25, column: 30, scope: !4)
+!20 = !DILocation(line: 25, column: 35, scope: !4)
+!21 = !DILocation(line: 26, column: 19, scope: !4)
+!22 = !DILocation(line: 28, column: 20, scope: !4)
+!23 = !DILocation(line: 30, column: 18, scope: !4)
+!24 = !DILocation(line: 31, column: 18, scope: !4)
+!25 = !DILocation(line: 32, column: 18, scope: !4)
+!26 = !DILocation(line: 33, column: 18, scope: !4)
+!27 = !DILocation(line: 34, column: 18, scope: !4)
+!28 = !DILocation(line: 35, column: 18, scope: !4)
+!29 = !DILocation(line: 36, column: 19, scope: !4)
+!30 = !DILocation(line: 37, column: 19, scope: !4)
+!31 = !DILocation(line: 38, column: 19, scope: !4)
+!32 = !DILocation(line: 39, column: 19, scope: !4)
+!33 = !DILocation(line: 40, column: 19, scope: !4)
+!34 = !DILocation(line: 41, column: 20, scope: !4)
+!35 = !DILocation(line: 42, column: 19, scope: !4)
+!36 = !DILocation(line: 43, column: 19, scope: !4)
+!37 = !DILocation(line: 44, column: 20, scope: !4)
+!38 = !DILocation(line: 45, column: 19, scope: !4)
+!39 = !DILocation(line: 46, column: 19, scope: !4)
+!40 = !DILocation(line: 47, column: 20, scope: !4)
+!41 = !DILocation(line: 48, column: 19, scope: !4)
+!42 = !DILocation(line: 49, column: 19, scope: !4)
+!43 = !DILocation(line: 50, column: 20, scope: !4)
+!44 = !DILocation(line: 51, column: 19, scope: !4)
+!45 = !DILocation(line: 52, column: 19, scope: !4)
+!46 = !DILocation(line: 53, column: 20, scope: !4)
+!47 = !DILocation(line: 54, column: 19, scope: !4)
+!48 = !DILocation(line: 55, column: 19, scope: !4)
+!49 = !DILocation(line: 56, column: 20, scope: !4)
+!50 = !DILocation(line: 57, column: 19, scope: !4)
+!51 = !DILocation(line: 58, column: 19, scope: !4)
+!52 = !DILocation(line: 59, column: 20, scope: !4)
+!53 = !DILocation(line: 61, column: 20, scope: !4)
+!54 = !DILocation(line: 62, column: 20, scope: !4)
+!55 = !DILocation(line: 63, column: 28, scope: !4)
+!56 = !DILocation(line: 63, column: 40, scope: !4)
+!57 = !DILocation(line: 64, column: 25, scope: !4)
+!58 = !DILocation(line: 64, column: 37, scope: !4)
+!59 = !DILocation(line: 64, column: 4, scope: !4)
