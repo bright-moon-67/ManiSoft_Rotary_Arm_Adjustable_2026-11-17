@@ -1,0 +1,6 @@
+numpy==1.26.0
+scipy==1.15.2
+numba==0.61.0
+llvmlite==0.44.0
+tqdm==4.67.1
+colorama==0.4.6; platform_system == "Windows"

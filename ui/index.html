@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121821">
+  <title>悬吊柔性臂 · 仿真台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/scene.js"></script>
+  <script defer src="/controls.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="identity">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div>
+          <h1>悬吊柔性臂</h1>
+          <p>ManiSoft 仿真台</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <span id="status" class="status" data-state="idle" role="status">连接中</span>
+        <div id="section-count" class="segmented arm-size" role="group" aria-label="机械臂段数"
+             title="切换段数会复位姿态和驱动输入" hidden></div>
+        <button type="button" class="button secondary" id="reset" disabled>复位</button>
+        <button type="button" class="button primary" id="play" disabled>运行</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="visual-column" aria-label="仿真视图与状态">
+        <div class="viewport">
+          <canvas id="scene" tabindex="0" aria-label="三维仿真视图。可拖动或用方向键转动视角，用滚轮或加减键缩放。"></canvas>
+          <div class="view-header">
+            <div>
+              <h2>三维视图</h2>
+              <p>拖动旋转 · 滚轮缩放</p>
+            </div>
+            <div class="segmented cameras" aria-label="预设视角">
+              <button type="button" data-view="iso" aria-pressed="true">等轴</button>
+              <button type="button" data-view="front" aria-pressed="false">正视</button>
+              <button type="button" data-view="side" aria-pressed="false">侧视</button>
+              <button type="button" data-view="top" aria-pressed="false">俯视</button>
+            </div>
+          </div>
+          <div class="view-overlay">
+            <div class="front-key"><i></i>局部前向</div>
+            <div class="coordinates" aria-label="末端位置">
+              <span class="metric-label">末端位置 <small>mm</small></span>
+              <dl>
+                <div><dt class="axis-x">X</dt><dd id="tip-x">—</dd></div>
+                <div><dt class="axis-y">Y</dt><dd id="tip-y">—</dd></div>
+                <div><dt class="axis-z">Z</dt><dd id="tip-z">—</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div id="scene-message" class="scene-message">正在连接仿真求解器</div>
+        </div>
+        <section id="telemetry" class="telemetry" aria-label="仿真读数" hidden></section>
+      </section>
+
+      <aside class="controls" aria-label="操控面板">
+        <section class="panel gimbal-panel">
+          <div class="panel-heading">
+            <h2>云台角度</h2>
+            <span>目标 / 当前</span>
+          </div>
+          <div id="angles" class="angle-stack"></div>
+        </section>
+        <section class="panel drive-panel">
+          <div class="panel-heading">
+            <h2>软臂驱动</h2>
+            <button type="button" class="text-button" id="preset" disabled>演示姿态&nbsp; ↗</button>
+          </div>
+          <div id="sections" class="segmented sections" aria-label="选择驱动段" hidden></div>
+          <div class="orientation">后方</div>
+          <div id="channels" class="channels"></div>
+          <div class="orientation">前方</div>
+        </section>
+        <section class="panel material-panel">
+          <div class="panel-heading">
+            <h2>材料参数</h2>
+            <button type="button" class="text-button" id="gravity-preset" disabled>自重试动&nbsp; ↗</button>
+          </div>
+          <div id="material" class="material-control"></div>
+          <div id="arm-parameters" class="arm-parameters" hidden>
+            <div class="parameter-fields">
+              <label>
+                <span>单段质量</span>
+                <span class="number-wrap"><input class="number" type="number" id="section-mass-g">g</span>
+              </label>
+              <label title="150% 表示满输入时的自由长度为原长的 1.5 倍">
+                <span>最大伸长率</span>
+                <span class="number-wrap"><input class="number" type="number" id="max-length-percent">% 原长</span>
+              </label>
+            </div>
+            <p id="mass-and-length" class="bending-reference"></p>
+          </div>
+          <div id="bending-controls" class="bending-controls" hidden>
+            <div class="panel-heading">
+              <h3>分段弯曲刚度</h3>
+              <button type="button" class="text-button" id="upper-bend-preset" disabled>首段试动&nbsp; ↗</button>
+            </div>
+            <p class="bending-reference">百分比相对于当前模量的基准刚度</p>
+            <div id="bending-fields" class="bending-fields"></div>
+          </div>
+        </section>
+        <p id="error" class="error" role="alert" hidden></p>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
